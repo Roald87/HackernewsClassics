@@ -48,14 +48,17 @@ id	title	url	count	median_score	popularity
 18776618	Reverse engineering guide for beginners: Methodology and tools	https://0x00sec.org/t/re-guide-for-beginners-methodology-and-tools/2242	3	801	2403
 18848389	Announcing unlimited free private repos	https://blog.github.com/2019-01-07-new-year-new-github/	3	2867	8601
 18973477	Google proposes changes to Chromium which would disable uBlock Origin	https://bugs.chromium.org/p/chromium/issues/detail?id=896897&desc=2#c23	3	1527	4581
+19038159	DuckDuckGo moves beyond search to also protect you while browsing	https://spreadprivacy.com/privacy-simplified/	4	544.5	2178
 19315273	Ghidra, NSA's reverse-engineering tool	https://www.nsa.gov/ghidra	3	1283	3849
+19392673	How the Maker of TurboTax Fought Free, Simple Tax Filing	https://www.propublica.org/article/how-the-maker-of-turbotax-fought-free-simple-tax-filing	4	569	2276
 19607449	Show HN: Web Design in 4 minutes	https://jgthms.com/web-design-in-4-minutes/	3	1624	4872
 19756125	Google Is Eating Our Mail	https://www.tablix.org/~avian/blog/archives/2019/04/google_is_eating_our_mail/	3	1931	5793
 19895310	How I Run a Company with ADHD	https://www.andrewaskins.com/how-i-run-a-company-with-adhd/	3	784	2352
 20044430	Google to restrict modern ad blocking Chrome extensions to enterprise users	https://9to5google.com/2019/05/29/chrome-ad-blocking-enterprise-manifest-v3/	3	2093	6279
 20254057	Startup idea checklist	https://www.defmacro.org/2019/03/26/startup-checklist.html	3	1251	3753
 20326909	Advanced Data Structures	https://courses.csail.mit.edu/6.851/	3	1276	3828
-20514755	Visual Information Theory	https://colah.github.io/posts/2015-09-Visual-Information/	5	543	2715
+20514755	Visual Information Theory (2015)	https://colah.github.io/posts/2015-09-Visual-Information/	5	543	2715
+20566139	Blender 2.80	https://www.blender.org/download/releases/2-80/	4	532	2128
 20570025	Math Basics for Computer Science and Machine Learning [pdf]	https://www.cis.upenn.edu/~jean/math-basics.pdf	4	883	3532
 21188092	Supreme Court allows blind people to sue retailers if websites aren't accessible	https://www.latimes.com/politics/story/2019-10-07/blind-person-dominos-ada-supreme-court-disabled	4	743	2972
 21246518	Apple of 2019 is the Linux of 2000	https://nibblestew.blogspot.com/2019/10/apple-of-2019-is-linux-of-2000.html	3	792	2376
@@ -67,12 +70,14 @@ id	title	url	count	median_score	popularity
 21892714	Apple News No Longer Supports RSS	https://mjtsai.com/blog/2019/12/26/apple-news-no-longer-supports-rss/	3	781	2343
 21899491	Samsung TVs May Upload Screenshots for Automatic Content Recognition	https://www.samsung.com/us/account/privacy-policy/	3	1246	3738
 21936234	Ask HN: A New Decade. Any Predictions? (2010)	https://news.ycombinator.com/item?id=1025681	3	908	2724
+21947551	When good ideas make bad business	https://tjcx.me/posts/i-wasted-40k-on-a-fantastic-startup-idea/	3	735	2205
 22004998	Fireflies	https://ncase.me/fireflies/	3	1243	3729
 22151396	Responsive Pixel Art	https://essenmitsosse.de/pixel/	3	1622	4866
 22238335	Why Discord is switching from Go to Rust	https://blog.discordapp.com/why-discord-is-switching-from-go-to-rust-a190bbca2b1f	3	1582	4746
 22261612	FLIF – Free Lossless Image Format	https://flif.info/	4	691	2764
 22400597	"Pwned Passwords" V2 With Half a Billion Passwords	https://www.troyhunt.com/ive-just-launched-pwned-passwords-version-2/	3	842	2526
 22440944	Programmers generate every possible melody in MIDI to prevent lawsuits	https://www.musictech.net/news/programmers-generate-every-possible-melody-in-midi-to-prevent-lawsuits/	3	829	2487
+22491170	“Let’s use Kubernetes.” Now you have eight problems	https://pythonspeed.com/articles/dont-need-kubernetes/	3	719	2157
 22524026	Using Anki to remember what you read	https://superorganizers.substack.com/p/how-to-build-a-learning-machine	3	901	2703
 22610829	TikTok told moderators to suppress posts by “ugly” people and the poor	https://theintercept.com/2020/03/16/tiktok-app-moderators-users-discrimination/	3	790	2370
 22815453	New Google SRE book: Building Secure and Reliable Systems	https://landing.google.com/sre/books/	3	1429	4287
@@ -90,6 +95,7 @@ id	title	url	count	median_score	popularity
 23816678	Dsxyliea	https://geon.github.io/programming/2016/03/03/dsxyliea	4	910.5	3642
 23845575	The Importance of Deep Work and the 30-Hour Method for Learning a New Skill	https://azeria-labs.com/the-importance-of-deep-work-the-30-hour-method-for-learning-a-new-skill/	4	1331	5324
 24100105	Linus Torvalds apologizes for his behavior, takes time off	https://lore.kernel.org/lkml/CA+55aFy+Hv9O5citAawS+mVZO+ywCKd9NQ2wxUmGsz9ZJzqgJQ@mail.gmail.com/	3	2585	7755
+24372584	Reddit app got 50M downloads by making mobile web experience miserable	https://www.androidpolice.com/2020/09/02/reddit-gets-its-app-to-50-million-play-store-downloads-mostly-by-making-the-mobile-web-experience-miserable/	3	710	2130
 24541964	I no longer build software	https://github.com/docker/cli/issues/267#issuecomment-695149477	3	1287	3861
 24696658	Show HN: I made a site where you practice typing by retyping entire novels	https://typelit.io	3	1589	4767
 24707407	Show HN: I built a Rotten Tomatoes-style platform for durable products	https://www.buyforlifeproducts.com/	3	1392	4176
@@ -106,30 +112,38 @@ id	title	url	count	median_score	popularity
 25849800	I tried creating a web browser, and Google blocked me	https://blog.samuelmaddock.com/posts/google-widevine-blocked-my-browser/	3	1920	5760
 26025336	Del.icio.us	https://del.icio.us/	3	1649	4947
 26114194	“I saw that you spun up an Ubuntu image in Azure”	https://twitter.com/LucaBongiorni/status/1359560585990537216	4	604	2416
+26114886	Decades-Old Computer Science Conjecture Solved in Two Pages	https://www.quantamagazine.org/mathematician-solves-computer-science-conjecture-in-two-pages-20190725/	3	752	2256
 26420665	Goodbye MongoDB, Hello PostgreSQL	https://developer.olery.com/blog/goodbye-mongodb-hello-postgresql/	3	802	2406
 26469753	Rockstar thanks GTA Online player who fixed load times, official update coming	https://www.pcgamer.com/rockstar-thanks-gta-online-player-who-fixed-poor-load-times-official-update-coming/	3	1032	3096
 26487854	GitHub, fuck your name change	https://mooseyanon.medium.com/github-f-ck-your-name-change-de599033bbbe	3	3353	10059
-26536019	Backblaze submitting names and sizes of files in B2 buckets to Facebook	https://twitter.com/Benjojo12/status/1373707799054712836	3	1064	3192
+26586029	In Defense of Richard Stallman	https://geoff.greer.fm/2019/09/30/in-defense-of-richard-stallman/	3	744	2232
 26805702	Show HN: Lofi.cafe	https://lofi.cafe	3	1192	3576
 26891811	Exploiting vulnerabilities in Cellebrite UFED and Physical Analyzer	https://signal.org/blog/cellebrite-vulnerabilities/	3	1897	5691
 26910579	Why Lichess will always be free	https://lichess.org/blog/YF-ZORQAACAA89PI/why-lichess-will-always-be-free.	3	1524	4572
 26982286	Yayagram	https://twitter.com/mrcatacroquer/status/1386318806411325440	4	639.5	2558
+26998308	Show HN: Second-Chance Pool	https://news.ycombinator.com/pool	4	543	2172
 27061789	Crazy New Ideas	https://paulgraham.com/newideas.html	3	901	2703
 27129858	Google Docs will now use canvas based rendering	https://workspaceupdates.googleblog.com/2021/05/Google-Docs-Canvas-Based-Rendering-Update.html	3	1167	3501
 27335940	It's time for us in the tech world to speak out about cryptocurrency	https://twitter.com/Pinboard/status/1399058952336277505	3	949	2847
+27431910	Althttpd: Simple webserver in a single C file	https://sqlite.org/althttpd/doc/trunk/althttpd.md	3	715	2145
 27569594	Hire-to-fire at Amazon India?	https://leetcode.com/discuss/compensation/1281540/amazon-lethal-for-career-think-100-times-before-you-join-amazon	3	962	2886
 27573393	Nixos-unstable’s ISO_minimal.x86_64-Linux is 100% reproducible	https://discourse.nixos.org/t/nixos-unstable-s-iso-minimal-x86-64-linux-is-100-reproducible/13723	3	778	2334
 27641366	Reddit’s disrespectful design	https://ognjen.io/reddits-disrespectful-design/	3	1278	3834
+27654787	Estimates that mineral levels in vegetables have dropped by up to 90% since 1914	https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6163803/	3	743	2229
 27745184	Data Structure Visualizations	https://www.cs.usfca.edu/~galles/visualization/Algorithms.html	7	384	2688
 27872596	Zig cc: A drop-in replacement for GCC/Clang	https://andrewkelley.me/post/zig-cc-powerful-drop-in-replacement-gcc-clang.html	3	831	2493
+27930151	AWS's Egregious Egress	https://blog.cloudflare.com/aws-egregious-egress/	3	742	2226
 27997848	How to Get Startup Ideas	https://paulgraham.com/startupideas.html	3	914	2742
 28143796	GitHub Codespaces	https://github.com/features/codespaces	3	1769	5307
 28232627	The Lesson to Unlearn	https://paulgraham.com/lesson.html	3	1333	3999
-28544835	Home Assistant – open-source home automation	https://www.home-assistant.io/	5	561	2805
+28544835	Open-Source Home Automation	https://www.home-assistant.io/	5	561	2805
 28595967	Show HN: 40k HN comments mentioning books, extracted using deep learning	https://hacker-recommended-books.vercel.app/category/0/all-time/page/0/0	3	1359	4077
 28599349	Larry Ellison allegedly tried to have a professor fired for benchmarking Oracle	https://danluu.com/anon-benchmark/	4	660	2640
-28894481	Obsidian – A knowledge base from a local folder of plain text Markdown files	https://obsidian.md/	4	855.5	3422
+28844872	Why Birds Can Fly over Mount Everest	https://nautil.us/issue/86/energy/why-birds-can-fly-over-mount-everest	5	454	2270
+28894481	Show HN: Obsidian – A knowledge base that works on local Markdown files	https://obsidian.md/	4	855.5	3422
+28926582	Brave Search replaces Google as default search engine in the Brave browser	https://brave.com/search-and-web-discovery/	3	738	2214
 29010157	We only hire the trendiest	https://danluu.com/programmer-moneyball/	5	910	4550
+29109995	Why is Excalidraw so good?	https://offbyone.us/posts/why-is-excalidraw-so-good/	3	738	2214
 29175922	Tech sector job interviews assess anxiety, not software skills: study	https://news.ncsu.edu/2020/07/tech-job-interviews-anxiety/	4	1782	7128
 29193193	I'm not a Woman in Tech	https://communequation.wordpress.com/2017/07/05/im-not-a-woman-in-tech/	3	876	2628
 29341055	Underrated Reasons to Be Thankful	https://dynomight.net/thanks/	3	971	2913
@@ -137,15 +151,18 @@ id	title	url	count	median_score	popularity
 29482351	Apple CEO Tim Cook 'secretly' signed $275B deal with China in 2016	https://www.macrumors.com/2021/12/07/apple-ceo-tim-cook-secret-deal-with-china/	3	1209	3627
 29505477	Log4j RCE Found	https://www.lunasec.io/docs/blog/log4j-zero-day/	4	1385	5540
 29535937	Adventures of putting 16 GB of RAM in a motherboard that doesn’t support it	https://www.downtowndougbrown.com/2019/04/adventures-of-putting-16-gb-of-ram-in-a-motherboard-that-doesnt-support-it/	3	817	2451
+29601573	Internet addiction and the habit of book reading	https://benwajdi.com/2021/12/18/is-internet-addiction-eradicating-the-habit-of-reading/	3	760	2280
 29661935	This Page is Designed to Last	https://jeffhuang.com/designed_to_last/	3	1321	3963
 29760190	Google's “Director of Engineering” Hiring Test	https://www.gwan.com/blog/20160405.html	4	1166.5	4666
 29789137	Elizabeth Holmes found guilty	https://www.axios.com/theranos-elizabeth-holmes-verdict-df20ad3f-95bd-400c-bf42-a379ade65c2c.html	3	1712	5136
 29845208	My First Impressions of Web3	https://moxie.org/2022/01/07/web3-first-impressions.html	3	3393	10179
-29873106	BitTorrent v2	https://blog.libtorrent.org/2020/09/bittorrent-v2/	4	766	3064
+29852783	DuckDuckGo Traffic	https://duckduckgo.com/traffic	3	727	2181
+29873106	BitTorrent v2 (2020)	https://blog.libtorrent.org/2020/09/bittorrent-v2/	4	766	3064
 29979098	Microsoft to Acquire Activision Blizzard	https://news.microsoft.com/2022/01/18/microsoft-to-acquire-activision-blizzard-to-bring-the-joy-and-community-of-gaming-to-everyone-across-every-device/	3	2051	6153
 30024985	“We have no reason to believe 5G is safe”	https://blogs.scientificamerican.com/observations/we-have-no-reason-to-believe-5g-is-safe/	3	925	2775
 30060405	Google Drive flags file only containing “1” for copyright infringement	https://twitter.com/emilyldolson/status/1485434187968614411	3	1117	3351
 30174518	Programming books you might want to consider reading	https://danluu.com/programming-books/	3	1019	3057
+30358903	Music theory for nerds	https://eev.ee/blog/2016/09/15/music-theory-for-nerds/	3	766	2298
 30367906	Worldle	https://worldle.teuteuf.fr/	3	879	2637
 30384191	The Day AppGet Died	https://keivan.io/the-day-appget-died/	3	1930	5790
 30430041	Things You Notice When You Quit the News	https://www.raptitude.com/2016/12/five-things-you-notice-when-you-quit-the-news/	5	891	4455
@@ -153,11 +170,14 @@ id	title	url	count	median_score	popularity
 30528205	Degoogle: Cutting Google out of your life	https://degoogle.jmoore.dev/	4	1257	5028
 30689024	Go 1.18	https://go.dev/blog/go1.18	3	773	2319
 30765546	Google Maps Hacks	https://www.simonweckert.com/googlemapshacks.html	3	1410	4230
-30794308	Reddit's website uses DRM for fingerprinting (2020)	https://smitop.com/post/reddit-whiteops/	4	752.5	3010
-30856968	Filing taxes could be free & simple. H&R Block & Intuit lobby against it (2017)	https://www.propublica.org/article/filing-taxes-could-be-free-simple-hr-block-intuit-lobbying-against-it	5	509	2545
+30794308	Reddit's website uses DRM for fingerprinting	https://smitop.com/post/reddit-whiteops/	4	752.5	3010
+30843380	The sad state of sysadmin in the age of containers (2015)	https://www.vitavonni.de/blog/201503/2015031201-the-sad-state-of-sysadmin-in-the-age-of-containers.html	5	428	2140
+30856968	H&R Block and Intuit Lobby Against Free and Simple Tax Filing (2017)	https://www.propublica.org/article/filing-taxes-could-be-free-simple-hr-block-intuit-lobbying-against-it	5	509	2545
 31075622	Overhauling Mario 64's code to reach 30 FPS and render 6x faster on N64 [video]	https://www.youtube.com/watch?v=t_rzYnXEQlE	4	699	2796
 31085385	I Just Hit $100k/year On GitHub Sponsors	https://calebporzio.com/i-just-hit-dollar-100000yr-on-github-sponsors-heres-how-i-did-it	3	1469	4407
-31180816	I got a computer science degree in 3 months for less than $5000 (2020)	https://miguelrochefort.com/blog/cs-degree/	5	470	2350
+31180816	I prepared for a decade to graduate in CS in three months	https://miguelrochefort.com/blog/cs-degree/	5	470	2350
+31260061	What are your most used self-hosted applications?	https://noted.lol/what-are-your-most-used-self-hosted-applications/	3	736	2208
+31273802	7GUIs	https://eugenkiss.github.io/7guis/tasks/	3	753	2259
 31279526	Learning Synths	https://learningsynths.ableton.com/	3	969	2907
 31327766	Give Me Back My Monolith	https://www.craigkerstiens.com/2019/03/13/give-me-back-my-monolith/	3	861	2583
 31344981	Nvidia releases open-source GPU kernel modules	https://developer.nvidia.com/blog/nvidia-releases-open-source-gpu-kernel-modules/	3	2410	7230
@@ -165,10 +185,12 @@ id	title	url	count	median_score	popularity
 31564711	"DigitalOcean Killed Our Company"	https://twitter.com/w3Nicolas/status/1134529316904153089	3	1343	4029
 31627181	The decline of the family has unleashed an epidemic of loneliness	https://www.city-journal.org/decline-of-family-loneliness-epidemic	3	1329	3987
 31636812	Absolute truths I unlearned as junior developer	https://monicalent.com/blog/2019/06/03/absolute-truths-unlearned-as-junior-developer/	3	1529	4587
+31667179	Opera, Brave, Vivaldi to ignore Chrome's anti-ad-blocker changes	https://www.zdnet.com/article/opera-brave-vivaldi-to-ignore-chromes-anti-ad-blocker-changes-despite-shared-codebase/	4	571	2284
 31703087	A Facebook crawler was making 7M requests per day to my stupid website	https://coding.napolux.com/a-facebook-crawler-was-making-7m-requests-per-day-to-my-stupid-website/	3	1074	3222
 31778490	GNOME has no thumbnails in the file picker and my toilets are blocked	https://jayfax.neocities.org/mediocrity/gnome-has-no-thumbnails-in-the-file-picker.html	4	1505	6020
 31805431	0.30000000000000004	https://0.30000000000000004.com/	5	533	2665
 31821578	Heyyyyyyyyyyyy.com	https://heyyyyyyyyyyyy.com/	3	843	2529
+31863966	Goodbye Zachtronics	https://kotaku.com/zachtronics-farewell-goodbye-closing-eliza-last-call-bb-1849096767	3	752	2256
 31999259	Why isn't the internet more fun and weird?	https://jarredsumner.com/codeblog/	4	1516	6064
 32188563	Why Taxpayers Pay McKinsey $3M a Year for a Recent College Graduate Contractor	https://mattstoller.substack.com/p/why-taxpayers-pay-mckinsey-3m-a-year	3	781	2343
 32213468	Why GNU grep is Fast	https://lists.freebsd.org/pipermail/freebsd-current/2010-August/019310.html	11	329	3619
@@ -187,7 +209,9 @@ id	title	url	count	median_score	popularity
 33259289	Forgotten Employee (2002)	https://sites.google.com/site/forgottenemployee/	4	633.5	2534
 33311110	Dotfile madness	https://0x46.net/thoughts/2019/02/01/dotfile-madness/	4	669	2676
 33363770	We’re dropping Google Ads	https://www.groundup.org.za/article/why-were-dropping-google-ads/	3	1477	4431
+33425697	Show HN: See a Satellite Tonight. No Telescope Required	https://james.darpinian.com/satellites/	4	542	2168
 33450753	Stripe laying off around 14% of workforce	https://stripe.com/en-au/newsroom/news/ceo-patrick-collisons-email-to-stripe-employees	3	997	2991
+33539192	Stretch iPhone to its limit: 2GiB Stable Diffusion model runs locally on device	https://liuliu.me/eyes/stretch-iphone-to-its-limit-a-2gib-model-that-can-draw-everything-in-your-pocket/	3	749	2247
 33581856	Build Your Own Text Editor	https://viewsourcecode.org/snaptoken/kilo/	4	799	3196
 33809090	FTX’s collapse was a crime, not an accident	https://www.coindesk.com/layer2/2022/11/30/ftxs-collapse-was-a-crime-not-an-accident/	3	1082	3246
 33874292	Google: 90% of our engineers use the software you wrote (Homebrew), but...	https://twitter.com/mxcl/status/608682016205344768	4	642	2568
@@ -204,6 +228,7 @@ id	title	url	count	median_score	popularity
 34398396	A cab ride I'll never forget (1999)	https://kentnerburn.com/the-cab-ride-ill-never-forget/	3	1717	5151
 34434636	Things I’ve learned in my 20 years as a software engineer	https://www.simplethread.com/20-things-ive-learned-in-my-20-years-as-a-software-engineer/	4	1081	4324
 34572263	The “Build Your Own Redis” Book Is Completed	https://build-your-own.org/blog/20230127_byor/	4	599	2396
+34601498	Sourcehut will blacklist the Go module mirror	https://sourcehut.org/blog/2023-01-09-gomodulemirror/	4	550	2200
 34612162	Virtual DOM is pure overhead (2018)	https://svelte.dev/blog/virtual-dom-is-pure-overhead	6	521	3126
 34671637	IBM is not doing "cognitive computing" with Watson (2016)	https://www.rogerschank.com/fraudulent-claims-made-by-IBM-about-Watson-and-AI	4	692.5	2770
 34726115	A GPT in 60 Lines of NumPy	https://jaykmody.com/blog/gpt-from-scratch/	3	1563	4689
@@ -215,31 +240,38 @@ id	title	url	count	median_score	popularity
 34999464	A senior engineer's guide to the system design interview	https://interviewing.io/guides/system-design-interview	3	909	2727
 35130764	Google Reader shutting down	https://googleblog.blogspot.com/2013/03/a-second-spring-of-cleaning.html	5	1964	9820
 35130975	Advanced Compilers: Self-Guided Online Course	https://www.cs.cornell.edu/courses/cs6120/2020fa/self-guided/	3	827	2481
+35186812	Introducing react.dev	https://react.dev/blog/2023/03/16/introducing-react-dev	3	748	2244
 35231111	Cyclists now outnumber motorists in City of London	https://www.forbes.com/sites/carltonreid/2023/03/01/cyclists-now-outnumber-motorists-in-city-of-london/	3	1018	3054
 35297487	Gordon Moore has died	https://www.moore.org/article-detail?newsUrlName=in-memoriam-gordon-moore-1929-2023	3	2594	7782
 35391484	Twitter's Recommendation Algorithm	https://blog.twitter.com/engineering/en_us/topics/open-source/2023/twitter-recommendation-algorithm	3	1700	5100
 35448357	QOI: Lossless Image Compression in O(n) Time	https://phoboslab.org/log/2021/11/qoi-fast-lossless-image-compression	3	1057	3171
 35448899	Bob Lee, former CTO of Square, has died after being stabbed in San Francisco	https://www.sfgate.com/bayarea/article/mill-valley-man-killed-sf-stabbing-17878809.php	3	1314	3942
 35504053	Show HN: I wrote my own RTS game engine in C	https://github.com/eduard-permyakov/permafrost-engine	4	641.5	2566
+35525294	I worked at Google for -10 days	https://andgein.ru/blog/all/20-i-worked-at-google-for-10-days/	3	727	2181
+35528315	Substack Notes Launched	https://on.substack.com/p/notes	3	748	2244
 35536550	Semaphore: A Full-Body Keyboard	https://github.com/everythingishacked/Semaphore	3	1362	4086
 35611923	A search engine that favors text-heavy sites and punishes modern web design	https://search.marginalia.nu/	3	3441	10323
 35813322	Google “We have no moat, and neither does OpenAI”	https://www.semianalysis.com/p/google-we-have-no-moat-and-neither	3	2455	7365
 35929362	Let’s fix font size	https://tonsky.me/blog/font-size/	3	918	2754
 35935796	Get started making music	https://learningmusic.ableton.com/	5	1176	5880
-35950094	This word does not exist	https://www.thisworddoesnotexist.com/	3	956	2868
+35950094	This Word Does Not Exist	https://www.thisworddoesnotexist.com/	3	956	2868
 35985240	User Inyerface – A worst-practice UI experiment	https://userinyerface.com/	3	944	2832
 36069847	Everything you always wanted to know about mathematics (2013) [pdf]	https://www.math.cmu.edu/~jmackey/151_128/bws_book.pdf	3	941	2823
 36087442	Paper Airplane Designs (2013)	https://www.foldnfly.com/#/1-1-1-1-1-1-1-1-2	5	538	2690
 36127703	JMAP – a modern email open standard	https://jmap.io/	6	573	3438
 36176198	My Business Card Runs Linux	https://www.thirtythreeforty.net/posts/2019/12/my-business-card-runs-linux/	4	2595	10380
+36192777	Sandstorm – An open source platform for personal servers	https://sandstorm.io/	5	434	2170
 36193326	The Rust I wanted had no future	https://graydon2.dreamwidth.org/307291.html	3	868	2604
 36296695	Show HN: Non.io, a Reddit-like platform Ive been working on for the last 4 years	https://non.io	3	1943	5829
 36428046	French govt. says users of uBlock Origin, Signal etc. are potential terrorists	https://www.laquadrature.net/en/2023/06/05/criminalization-of-encryption-the-8-december-case/	3	923	2769
 36467224	The 'Fuck You' Pattern	https://cedwards.xyz/the-fuck-you-pattern/	4	872.5	3490
 36740821	The Bus Ticket Theory of Genius	https://paulgraham.com/genius.html	3	1164	3492
+36811554	I have written a JVM in Rust	https://andreabergia.com/blog/2023/07/i-have-written-a-jvm-in-rust/	3	718	2154
 36827438	I am dying of squamous cell carcinoma, and potential treatments are out of reach	https://jakeseliger.com/2023/07/22/i-am-dying-of-squamous-cell-carcinoma-and-the-treatments-that-might-save-me-are-just-out-of-reach/	3	913	2739
 36928043	What I Would Do If I Ran Tarsnap	https://www.kalzumeus.com/2014/04/03/fantasy-tarsnap/	3	801	2403
+36933603	Show HN: San Francisco Compute – 512 H100s at <$2/hr for research and startups	https://sfcompute.org/	3	727	2181
 37011324	Bram Moolenaar has died	https://groups.google.com/g/vim_announce/c/tWahca9zkt4	3	4310	12930
+37032427	A career ending mistake	https://bitfieldconsulting.com/golang/career	3	755	2265
 37137448	Draw.io: Online Diagramming Website	https://github.com/jgraph/drawio	3	1091	3273
 37236916	A half-hour to learn Rust	https://fasterthanli.me/articles/a-half-hour-to-learn-rust	4	831.5	3326
 37250834	Hacker News Guidelines	https://news.ycombinator.com/newsguidelines.html	6	386	2316
@@ -248,6 +280,7 @@ id	title	url	count	median_score	popularity
 37468600	UK air traffic control meltdown	https://jameshaydon.github.io/nats-fail/	3	932	2796
 37499106	The Uselessness of Phenylephrine	https://www.science.org/content/blog-post/uselessness-phenylephrine	3	799	2397
 37509507	The Tyranny of the Marginal User	https://nothinghuman.substack.com/p/the-tyranny-of-the-marginal-user	3	1576	4728
+37554504	NSA's Backdoor Key from Lotus Notes (2002)	https://www.cypherspace.org/adam/hacks/lotus-nsa-key.html	5	442	2210
 37603905	Unlimited Kagi searches for $10 per month	https://blog.kagi.com/unlimited-searches-for-10	3	1748	5244
 37640816	Bitwarden – Free and Open Source Password Manager	https://bitwarden.com/	7	353	2471
 37842863	Beej's Guide to Network Programming (1994-2020)	https://beej.us/guide/bgnet/html/	3	993	2979
@@ -255,10 +288,12 @@ id	title	url	count	median_score	popularity
 38055832	Show HN: Redbean – Single-file distributable web server	https://justine.lol/redbean/index.html	3	1998	5994
 38061187	YouTube's Anti-Adblock and uBlock Origin	https://andadinosaur.com/youtube-s-anti-adblock-and-ublock-origin	3	781	2343
 38097031	Rob Pike’s Rules of Programming (1989)	https://users.ece.utexas.edu/~adnan/pike.html	7	473	3311
+38109778	Biohacking Lite	https://karpathy.github.io/2020/06/11/biohacking-lite/	3	731	2193
 38188162	Home Assistant blocked from integrating with Garage Door opener API	https://www.home-assistant.io/blog/2023/11/06/removal-of-myq-integration/	3	1181	3543
 38274782	Hacking ADHD: Strategies for the modern developer	https://www.ledger.com/blog/hacking-adhd-strategies-for-the-modern-developer	4	732	2928
 38381573	Reflecting on 18 Years at Google	https://ln.hixie.ch/?start=1700627373&count=1	3	2213	6639
 38392931	Despite having just 5.8% sales, over 38% of bug reports come from Linux	https://old.reddit.com/r/gamedev/comments/qeqn3b/despite_having_just_58_sales_over_38_of_bug/	3	1292	3876
+38487359	The Seamless Communication models	https://ai.meta.com/research/seamless-communication/	3	720	2160
 38566235	Goodbye, Clean Code	https://overreacted.io/goodbye-clean-code/	4	1032	4128
 38572675	The pro-Israel information war	https://jackpoulson.substack.com/p/inside-the-pro-israel-information	3	860	2580
 38586767	Gooey: Turn almost any Python command line program into a full GUI application	https://github.com/chriskiehl/Gooey	4	589.5	2358
@@ -268,16 +303,17 @@ id	title	url	count	median_score	popularity
 38831219	Standard Ebooks	https://standardebooks.org/	5	701	3505
 38877423	An app can be a home-cooked meal (2020)	https://www.robinsloan.com/notes/home-cooked-app/	5	556	2780
 38917175	The curious case of the Raspberry Pi in the network closet (2019)	https://blog.haschek.at/2019/the-curious-case-of-the-RasPi-in-our-network.html	3	799	2397
-38921237	How I cut GTA Online loading times by 70%	https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/	5	3883	19415
 38931559	Contra Wirecutter on the IKEA air purifier	https://dynomight.net/ikea-purifier/	3	1474	4422
+39021946	30 years later, QBasic is still the best	https://www.nicolasbize.com/blog/30-years-later-qbasic-is-still-the-best/	6	373	2238
 39066136	Spotube: Open-source Spotify-Youtube client	https://github.com/KRTirtho/spotube	3	853	2559
 39108360	Paper Airplane Designs	https://www.foldnfly.com/	6	911.5	5469
+39217149	My favourite Git commit (2019)	https://dhwthompson.com/2019/my-favourite-git-commit	3	714	2142
 39232976	Pkl, a Programming Language for Configuration	https://pkl-lang.org/blog/introducing-pkl.html	3	930	2790
 39356920	Is something bugging you?	https://antithesis.com/blog/is_something_bugging_you/	3	1179	3537
 39522640	Sandspiel – A falling sand game built in Rust and WebGL	https://sandspiel.club/	3	1323	3969
 39570692	Ente: Open-Source, E2E Encrypted, Google Photos Alternative	https://ente.io/	3	964	2892
 39581358	Music for Programming	https://musicforprogramming.net/	9	510	4590
-39629044	Eloquent JavaScript - An interactive online book about programming 	https://eloquentjavascript.net/	7	632	4424
+39629044	Eloquent JavaScript 4th edition (2024)	https://eloquentjavascript.net/	7	632	4424
 39761419	Htmlq: like jq, but for html	https://github.com/mgdm/htmlq	3	961	2883
 39795090	Atlassian fired me while I was taking care of my wife who is fighting cancer	https://shitlassian.com/	3	1426	4278
 39799755	Game of Life, simulating itself, infinitely zoomable	https://oimo.io/works/life/	4	1293.5	5174
@@ -292,7 +328,7 @@ id	title	url	count	median_score	popularity
 40247604	DNS traffic can leak outside the VPN tunnel on Android	https://mullvad.net/en/blog/dns-traffic-can-leak-outside-the-vpn-tunnel-on-android	3	835	2505
 40280490	Caniemail.com – like caniuse but for email content	https://www.caniemail.com/	4	718.5	2874
 40280726	Why Enterprise Software Sucks	https://twitter.com/random_walker/status/1182635589604171776	3	1310	3930
-40329388	Immersive Linear Algebra (2015)	https://immersivemath.com/ila/index.html	5	876	4380
+40329388	Immersive Linear Algebra – A free interactive online book	https://immersivemath.com/ila/index.html	5	876	4380
 40378114	Visual design rules you can safely follow	https://anthonyhobday.com/sideprojects/saferules/	3	1978	5934
 40390287	Bend: a high-level language that runs on GPUs (via HVM2)	https://github.com/HigherOrderCO/Bend	3	1041	3123
 40439515	Windows 10 wallpaper was physically built and photographed (2015)	https://gmunk.com/Windows-10-Desktop/	3	773	2319
@@ -314,7 +350,7 @@ id	title	url	count	median_score	popularity
 41023547	rr – record and replay debugger for C/C++	https://rr-project.org/	8	338	2704
 41046773	Open source AI is the path forward	https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/	3	2360	7080
 41069829	AI solves International Math Olympiad problems at silver medal level	https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/	3	1370	4110
-41079264	Lionel Messi Is Impossible (2014)	https://fivethirtyeight.com/features/lionel-messi-is-impossible/	7	404	2828
+41079264	An analysis of Lionel Messi	https://fivethirtyeight.com/features/lionel-messi-is-impossible/	7	404	2828
 41146239	"We ran out of columns"	https://jimmyhmiller.github.io/ugliest-beautiful-codebase	3	1641	4923
 41224260	A UX designer walks into a Tesla Bar	https://jenson.org/tesla/	3	906	2718
 41275920	Magic Wormhole: get things from one computer to another, safely	https://github.com/magic-wormhole/magic-wormhole	3	816	2448
@@ -333,7 +369,7 @@ id	title	url	count	median_score	popularity
 41688966	This shouldn't have happened: A vulnerability postmortem	https://googleprojectzero.blogspot.com/2021/12/this-shouldnt-have-happened.html	3	938	2814
 41693087	NotebookLM's automatically generated podcasts are surprisingly effective	https://simonwillison.net/2024/Sep/29/notebooklm-audio-overview/	3	907	2721
 41775463	Nobel Prize in Physics awarded to John Hopfield and Geoffrey Hinton [pdf]	https://www.nobelprize.org/uploads/2024/09/advanced-physicsprize2024.pdf	3	943	2829
-41829913	Restic – Backups Done Right	https://restic.net/	6	573	3438
+41829913	Restic: Backups done right	https://restic.net/	6	573	3438
 41853810	Show HN: Graphite, a Blender-inspired 2D procedural design Rust app	https://graphite.rs/	3	785	2355
 41951131	Before you buy a domain name, first check to see if it's haunted	https://www.bryanbraun.com/2024/10/25/before-you-buy-a-domain-name-first-check-to-see-if-its-haunted/	3	936	2808
 42056918	98.css – A design system for building faithful recreations of old UIs	https://jdan.github.io/98.css/	5	606	3030
@@ -345,23 +381,30 @@ id	title	url	count	median_score	popularity
 42314547	IMG_0001	https://walzr.com/IMG_0001/	3	1861	5583
 42398952	Gukesh becomes the youngest chess world champion in history	https://lichess.org/@/Lichess/blog/wcc-2024-round-14-gukesh-becomes-the-youngest-world-champion-in-history/cDggdNZw	3	1118	3354
 42448405	GPS	https://ciechanow.ski/gps/	4	1657	6628
+42450913	Show HN: I spent 2 years building a personal finance simulator	https://projectionlab.com/	3	766	2298
+42481659	Singlefile: A web extension to save a complete web page into a single HTML file	https://github.com/gildas-lormeau/SingleFile	4	540	2160
 42517447	Ghostty 1.0	https://ghostty.org/	3	2319	6957
-42572662	Show HN: Mitmproxy2swagger – Automagically reverse-engineer REST APIs	https://github.com/alufers/mitmproxy2swagger	4	640.5	2562
+42572662	MitmProxy2Swagger: Automagically reverse-engineer REST APIs	https://github.com/alufers/mitmproxy2swagger	4	640.5	2562
 42611536	Stimulation Clicker	https://neal.fun/stimulation-clicker/	4	3082	12328
 42650954	20 lines of code that beat A/B testing every time	https://stevehanov.ca/blog/index.php?id=132	4	767	3068
 42657901	Meta's memo to employees rolling back DEI programs	https://www.axios.com/2025/01/10/meta-dei-memo-employees-programs	3	1189	3567
 42682305	The Origins of Wokeness	https://paulgraham.com/woke.html	3	935	2805
+42711781	WTF Happened in 1971? (2019)	https://wtfhappenedin1971.com/	8	279	2232
+42724284	I ditched the algorithm for RSS	https://joeyehand.com/blog/2025/01/15/i-ditched-the-algorithm-for-rssand-you-should-too/	3	744	2232
 42728916	Oh shit, git (2016)	https://ohshitgit.com/	7	412	2884
 42729151	David Lynch has died	https://variety.com/2025/film/news/david-lynch-dead-director-blue-velvet-twin-peaks-1236276106/	3	1190	3570
 42779541	Time to Take a Stand	https://blog.samaltman.com/time-to-take-a-stand	3	1131	3393
 42835806	Hacker News's Undocumented Features and Behaviors	https://github.com/minimaxir/hacker-news-undocumented	7	335	2345
 42837462	If OpenSSL were a GUI	https://smallstep.com/blog/if-openssl-were-a-gui/	5	744	3720
+42853633	Boom XB-1 First Supersonic Flight [video]	https://www.youtube.com/watch?v=-qisIViAHwI	3	713	2139
 42862246	I still like Sublime Text	https://ohdoylerules.com/workflows/why-i-still-like-sublime-text-in-2025/	3	1184	3552
+42864341	OpenAI says it has evidence DeepSeek used its model to train competitor	https://www.ft.com/content/a0dfedd1-5255-4fa9-8ccc-1fe01de87ea6	3	747	2241
 42909921	Everyone knows your location: tracking myself down through in-app ads	https://timsh.org/tracking-myself-down-through-in-app-ads/	3	1957	5871
 42948703	Embrace the Grind	https://jacobian.org/2021/apr/7/embrace-the-grind/	3	1167	3501
 42971446	Meta torrented & seeded 81.7 TB dataset containing copyrighted data	https://arstechnica.com/tech-policy/2025/02/meta-torrented-over-81-7tb-of-pirated-books-to-train-ai-authors-say/	3	1270	3810
 42972062	Asahi Linux lead developer Hector Martin resigns from Linux kernel	https://lkml.org/lkml/2025/2/7/9	3	918	2754
 42976698	Do-nothing scripting: the key to gradual automation	https://blog.danslimmon.com/2019/07/15/do-nothing-scripting-the-key-to-gradual-automation/	4	645	2580
+43023508	Smuggling arbitrary data through an emoji	https://paulbutler.org/2025/smuggling-arbitrary-data-through-an-emoji/	3	769	2307
 43024221	Leaking the email of any YouTube user for $10k	https://brutecat.com/articles/leaking-youtube-emails	3	1624	4872
 43036904	Resigning as Asahi Linux project lead	https://marcan.st/2025/02/resigning-as-asahi-linux-project-lead/	3	1116	3348
 43053844	We were wrong about GPUs	https://fly.io/blog/wrong-about-gpu/	3	921	2763
@@ -376,22 +419,30 @@ id	title	url	count	median_score	popularity
 43282905	Mistral OCR	https://mistral.ai/fr/news/mistral-ocr	3	1756	5268
 43332658	Happy 20th birthday, Y Combinator	https://twitter.com/garrytan/status/1899092996702048709	3	1421	4263
 43360113	SQL queries don't start with SELECT	https://jvns.ca/blog/2019/10/03/sql-queries-don-t-start-with-select/	3	905	2715
-43410692	fd: A simple, fast and user-friendly alternative to 'find'	https://github.com/sharkdp/fd	6	456	2736
+43396735	Block YouTube ads on AppleTV by decrypting and stripping ads from Profobuf (2022)	https://ericdraken.com/pfsense-decrypt-ad-traffic/	3	756	2268
+43410692	Show HN: A simple, fast and user-friendly alternative to find, written in Rust	https://github.com/sharkdp/fd	6	456	2736
 43427002	The Burnout Machine	https://unionize.fyi	3	853	2559
 43473489	Gemini 2.5	https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/	3	973	2919
+43498338	I genuinely don't understand why some people are still bullish about LLMs	https://twitter.com/skdh/status/1905132853672784121	3	718	2154
 43498984	Apple needs a Snow Sequoia	https://reviews.ofb.biz/safari/article/1300.html	3	992	2976
 43518866	Everyone knows all the apps on your phone	https://peabee.substack.com/p/everyone-knows-what-apps-you-use	4	1195	4780
 43545917	Electron band structure in germanium, my ass (2001)	https://pages.cs.wisc.edu/~kovar/hall.html	6	682	4092
 43561809	The Lonely Work of Moderating Hacker News	https://www.newyorker.com/news/letter-from-silicon-valley/the-lonely-work-of-moderating-hacker-news	6	453.5	2721
-43570533	Anime.js – A lightweight JavaScript animation library	https://animejs.com/	5	604	3020
+43570533	AnimeJs v4 Is Here	https://animejs.com/	5	604	3020
 43571851	AI 2027	https://ai-2027.com/	4	949	3796
 43580439	Google's infamous internal 2010 “I just want to serve 5TB” video now public	https://www.youtube.com/watch?v=3t6L-FlfeaI	3	1130	3390
+43675126	Open Guide to Equity Compensation	https://github.com/jlevy/og-equity-compensation	4	569	2276
+43678144	Making Software	https://www.makingsoftware.com/	3	752	2256
 43690289	Show HN: Unsure Calculator – back-of-a-napkin probabilistic calculator	https://filiph.github.io/unsure/	3	930	2790
+43691334	4chan Sharty Hack And Janitor Email Leak	https://knowyourmeme.com/memes/events/april-2025-4chan-sharty-hack-and-janitor-email-leak	3	710	2130
+43699883	Let's remove Quaternions from every 3D Engine	https://marctenbosch.com/quaternions/	5	452	2260
 43775926	You wouldn't steal a font	https://fedi.rib.gay/notes/a6xqityngfubsz0f	3	1401	4203
 43780363	Careless People	https://pluralistic.net/2025/04/23/zuckerstreisand/#zdgaf	3	1071	3213
+43780520	I accidentally saved my company half a million dollars	https://ludic.mataroa.blog/blog/i-accidentally-saved-half-a-million-dollars/	4	562	2248
 43829035	LibreLingo – FOSS Alternative to Duolingo	https://librelingo.app	3	804	2412
 43846487	Someone at YouTube needs glasses	https://jayd.ml/2025/04/30/someone-at-youtube-needs-glasses.html	3	1424	4272
 43905942	Show HN: Clippy – 90s UI for local LLMs	https://felixrieseberg.github.io/clippy/	3	1122	3366
+43912844	Zed: High-performance AI Code Editor	https://zed.dev/blog/fastest-ai-code-editor	3	747	2241
 43914832	Unity's Open-Source Double Standard: The Ban of VLC	https://mfkl.github.io/2024/01/10/unity-double-oss-standards.html	4	784	3136
 43918484	Ty: A fast Python type checker and language server	https://github.com/astral-sh/ty	3	916	2748
 43927926	Show HN: Void, an open-source Cursor/GitHub Copilot alternative	https://github.com/voideditor/void	4	647.5	2590
@@ -400,6 +451,7 @@ id	title	url	count	median_score	popularity
 44063703	Claude 4	https://www.anthropic.com/news/claude-4	3	2013	6039
 44073588	Postgres IDE in VS Code	https://techcommunity.microsoft.com/blog/adforpostgresql/announcing-a-new-ide-for-postgresql-in-vs-code-from-microsoft/4414648	3	1040	3120
 44089150	Path to a free self-taught education in Computer Science	https://github.com/ossu/computer-science	7	474	3318
+44115620	The Who Cares Era	https://dansinker.com/posts/2025-05-23-who-cares/	3	739	2217
 44163063	My AI skeptic friends are all nuts	https://fly.io/blog/youre-all-nuts/	3	2356	7068
 44182186	FFmpeg merges WebRTC support	https://git.ffmpeg.org/gitweb/ffmpeg.git/commit/167e343bbe75515a80db8ee72ffa0c607c944a00	3	877	2631
 44184542	Swift is Open Source	https://swift.org/	3	1824	5472
@@ -409,7 +461,7 @@ id	title	url	count	median_score	popularity
 44266828	If the moon were only 1 pixel: A tediously accurate solar system model (2014)	https://joshworth.com/dev/pixelspace/pixelspace_solarsystem.html	10	393	3930
 44303542	The Grug Brained Developer	https://grugbrain.dev/	7	1068	7476
 44329712	YouTube's new anti-adblock measures	https://iter.ca/post/yt-adblock/	3	991	2973
-44345334	Git Notes	https://tylercipriani.com/blog/2022/11/19/git-notes-gits-coolest-most-unloved-feature/	4	604	2416
+44345334	Git Notes: Git's coolest, most unloved­ feature (2022)	https://tylercipriani.com/blog/2022/11/19/git-notes-gits-coolest-most-unloved-feature/	4	604	2416
 44367084	Writing toy software is a joy	https://blog.jsbarretto.com/post/software-is-joy	3	820	2460
 44377031	Gemini CLI	https://blog.google/technology/developers/introducing-gemini-cli-open-source-ai-agent/	3	1428	4284
 44404905	MCP: An (Accidentally) Universal Plugin System	https://worksonmymachine.substack.com/p/mcp-an-accidentally-universal-plugin	4	808	3232
@@ -422,22 +474,26 @@ id	title	url	count	median_score	popularity
 44495428	Bootstrapping a side project into a profitable seven-figure business	https://projectionlab.com/blog/we-reached-1m-arr-with-zero-funding	3	1001	3003
 44502318	Supabase MCP can leak your entire SQL database	https://www.generalanalysis.com/blog/supabase-mcp-blog	3	848	2544
 44522683	Show HN: Ten years of running every day, visualized	https://nodaysoff.run	3	958	2874
+44527190	Grok: Searching X for "From:Elonmusk (Israel or Palestine or Hamas or Gaza)"	https://simonwillison.net/2025/Jul/11/grok-musk/	3	734	2202
 44544266	Bypassing Google's big anti-adblock update	https://0x44.xyz/blog/web-request-blocking/	3	1044	3132
 44599194	People kept working, became healthier while on basic income: report	https://www.cbc.ca/news/canada/hamilton/basic-income-mcmaster-report-1.5485729	3	822	2466
 44613625	A 14kb page can load much faster than a 15kb page	https://endtimes.dev/why-your-website-should-be-under-14kb-in-size/	4	718.5	2874
 44645353	How to Firefox	https://kau.sh/blog/how-to-firefox/	3	818	2454
-44697007	Teach Yourself Programming in 10,000 Hours	https://norvig.com/21-days.html	13	179	2327
+44663227	AI overviews cause massive drop in search clicks	https://arstechnica.com/ai/2025/07/research-shows-google-ai-overviews-reduce-website-clicks-by-almost-half/	3	758	2274
+44697007	Teach Yourself Programming in Ten Years (1998)	https://norvig.com/21-days.html	13	179	2327
 44701555	Dumb Pipe	https://www.dumbpipe.dev/	3	1016	3048
 44705533	The man who killed Google Search?	https://www.wheresyoured.at/the-men-who-killed-google/	5	1884	9420
+44710651	Face it: you're a crazy person	https://www.experimental-history.com/p/face-it-youre-a-crazy-person	3	760	2280
 44711519	Copyparty – Turn almost any device into a file server	https://github.com/9001/copyparty	3	1096	3288
 44748934	Slow	https://michaelnotebook.com/slow/index.html	3	991	2973
-44794508	Frigate: Open-source network video recorder with real-time AI object detection	https://frigate.video/	4	613.5	2454
+44794508	Monitor your security cameras with locally processed AI	https://frigate.video/	4	613.5	2454
 44819917	Emailing a one-time code is worse than passwords	https://blog.danielh.cc/blog/passwords	3	995	2985
 44848259	Don Knuth plays with ChatGPT	https://cs.stanford.edu/~knuth/chatGPT20.txt	3	927	2781
 44848782	Debian 13 “Trixie”	https://www.debian.org/News/2025/20250809	3	974	2922
 44864134	I tried every todo app and ended up with a .txt file	https://www.al3rez.com/todo-txt-journey	3	1402	4206
 44878147	Claude Sonnet 4 now supports 1M tokens of context	https://www.anthropic.com/news/1m-context	3	1324	3972
 44889941	Nginx introduces native support for ACME protocol	https://blog.nginx.org/blog/native-support-for-acme-protocol	3	810	2430
+44892209	PYX: The next step in Python packaging	https://astral.sh/blog/introducing-pyx	3	755	2265
 44921137	Good system design	https://www.seangoedecke.com/good-system-design/	4	957	3828
 44942501	Anna's Archive: An Update from the Team	https://annas-archive.org/blog/an-update-from-the-team.html	3	1087	3261
 44957443	AGENTS.md – Open format for guiding coding agents	https://agents.md/	3	837	2511
@@ -445,6 +501,7 @@ id	title	url	count	median_score	popularity
 45010876	What are OKLCH colors?	https://jakub.kr/components/oklch-colors	3	859	2577
 45017028	Google will allow only apps from verified developers to be installed on Android	https://9to5google.com/2025/08/25/android-apps-developer-verification/	3	3050	9150
 45026949	Gemini 2.5 Flash Image	https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/	3	1093	3279
+45062683	Updates to Consumer Terms and Privacy Policy	https://www.anthropic.com/news/updates-to-our-consumer-terms	3	756	2268
 45068091	Do the simplest thing that could possibly work	https://www.seangoedecke.com/the-simplest-thing-that-could-possibly-work/	3	1111	3333
 45083134	Notes on Managing ADHD	https://borretti.me/article/notes-on-managing-adhd	4	633	2532
 45099922	Next.js is infuriating	https://blog.meca.sh/3lxoty3shjc2z	3	1033	3099
@@ -453,22 +510,27 @@ id	title	url	count	median_score	popularity
 45130260	LLM Visualization	https://bbycroft.net/llm	5	972	4860
 45133935	Forking Chrome to render in a terminal	https://fathy.fr/carbonyl	4	676	2704
 45151661	Normalization of Deviance (2015)	https://danluu.com/wat/	8	313.5	2508
-45165684	Self-hosted photo and video backups directly from your mobile phone	https://github.com/immich-app/immich	4	661	2644
+45165684	Immich – High performance self-hosted photo and video management	https://github.com/immich-app/immich	4	661	2644
 45178389	Mistral raises 1.7B€, partners with ASML	https://mistral.ai/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai	3	802	2406
 45215722	'Lavender': The AI machine directing Israel's bombing in Gaza	https://www.972mag.com/lavender-ai-israeli-army-gaza/	3	1418	4254
 45217269	Why our website looks like an operating system	https://posthog.com/blog/why-os	4	684	2736
+45238055	Models of European metro stations	https://stations.albertguillaumes.cat/	3	742	2226
 45252817	Hosting a website on a disposable vape	https://bogdanthegeek.github.io/blog/projects/vapeserver/	5	1415	7075
 45259553	Top UN legal investigators conclude Israel is guilty of genocide in Gaza	https://www.middleeasteye.net/news/un-concludes-israel-guilty-genocide-gaza	3	1415	4245
 45262835	Things you can do with a Software Defined Radio (2024)	https://blinry.org/50-things-with-sdr/	3	976	2928
 45288690	KDE is now my favorite desktop	https://kokada.dev/blog/kde-is-now-my-favorite-desktop/	3	892	2676
+45297066	Help us raise $200k to free JavaScript from Oracle	https://deno.com/blog/javascript-tm-gofundme	3	714	2142
 45332860	Cloudflare is sponsoring Ladybird and Omarchy	https://blog.cloudflare.com/supporting-the-future-of-the-open-web/	3	776	2328
 45342364	Nine things I learned in ninety years	https://edwardpackard.com/wp-content/uploads/2025/09/Nine-Things-I-Learned-in-Ninety-Years.pdf	3	1006	3018
 45347117	Libghostty is coming	https://mitchellh.com/writing/libghostty-is-coming	4	828	3312
 45348495	Always Invite Anna	https://sharif.io/anna-alexei	3	1154	3462
 45393842	Typst: A Possible LaTeX Replacement	https://lwn.net/Articles/1037577/	3	786	2358
 45396441	A WebGL game where you deliver messages on a tiny planet	https://messenger.abeto.co/	4	2131	8524
+45404021	Privacy Badger is a free browser extension made by EFF to stop spying	https://privacybadger.org/	4	555	2220
 45439670	Gmail will no longer support checking emails from third-party accounts via POP	https://support.google.com/mail/answer/16604719?hl=en	4	658	2632
 45474050	A list of Hacker News's undocumented features and behaviors	https://github.com/minimaxir/hacker-news-undocumented/blob/master/README.md	6	545	3270
+45479165	Social Cooling (2017)	https://www.socialcooling.com/	5	432	2160
+45583336	What Americans die from vs. what the news reports on	https://ourworldindata.org/does-the-news-reflect-what-we-die-from	3	710	2130
 45591707	I almost got hacked by a 'job interview'	https://blog.daviddodda.com/how-i-almost-got-hacked-by-a-job-interview	3	897	2691
 45601750	TurboTax’s 20-year fight to stop Americans from filing taxes for free (2019)	https://www.propublica.org/article/inside-turbotax-20-year-fight-to-stop-americans-from-filing-their-taxes-for-free	4	860	3440
 45614922	Migrating from AWS to Hetzner	https://digitalsociety.coop/posts/migrating-to-hetzner-cloud/	3	1140	3420
@@ -489,6 +551,7 @@ id	title	url	count	median_score	popularity
 45898407	Yt-dlp: External JavaScript runtime now required for full YouTube support	https://github.com/yt-dlp/yt-dlp/issues/15012	3	1106	3318
 45936460	Our investigation into the suspicious pressure on Archive.today	https://adguard-dns.io/en/blog/archive-today-adguard-dns-block-demand.html	4	1816	7264
 45944296	Anthropic’s paper smells like bullshit	https://djnn.sh/posts/anthropic-s-paper-smells-like-bullshit/	3	1160	3480
+45945587	Heretic: Automatic censorship removal for language models	https://github.com/p-e-w/heretic	3	745	2235
 45963949	Cloudflare Global Network experiencing issues	https://www.cloudflarestatus.com/incidents/8gmgl950y3h7	3	2432	7296
 45967814	Google Antigravity	https://antigravity.google/	3	1088	3264
 45967999	Gemini 3	https://blog.google/products/gemini/gemini-3/	3	1735	5205
@@ -497,7 +560,7 @@ id	title	url	count	median_score	popularity
 46037637	Claude Opus 4.5	https://www.anthropic.com/news/claude-opus-4-5	3	1113	3339
 46038099	Unpowered SSDs slowly lose data	https://www.xda-developers.com/your-unpowered-ssd-is-slowly-losing-your-data/	3	770	2310
 46064757	Penpot: The Open-Source Figma	https://github.com/penpot/penpot	4	775	3100
-46075320	Pocketbase – open-source realtime back end in 1 file	https://pocketbase.io/	5	630	3150
+46075320	Pocketbase: Open-source back end in one file	https://pocketbase.io/	5	630	3150
 46086771	Leak confirms OpenAI is preparing ads on ChatGPT for public roll out	https://www.bleepingcomputer.com/news/artificial-intelligence/leak-confirms-openai-is-preparing-ads-on-chatgpt-for-public-roll-out/	4	854	3416
 46103376	Search tool that only returns content created before ChatGPT's public release	https://tegabrain.com/Slop-Evader	3	888	2664
 46124267	Anthropic acquires Bun	https://bun.com/blog/bun-joins-anthropic	3	2192	6576
@@ -506,9 +569,11 @@ id	title	url	count	median_score	popularity
 46138238	Ghostty is now non-profit	https://mitchellh.com/writing/ghostty-non-profit	3	1343	4029
 46138952	Everyone in Seattle hates AI	https://jonready.com/blog/posts/everyone-in-seattle-hates-ai.html	3	967	2901
 46146133	Show HN: PGlite – in-browser WASM Postgres with pgvector and live sync	https://pglite.dev/	5	605	3025
-46158191	Cloudflare had a partial outage	https://www.cloudflare.com/	4	777.5	3110
+46158191	Cloudflare was down	https://www.cloudflare.com/	4	777.5	3110
+46178347	Using LLMs at Oxide	https://rfd.shared.oxide.computer/rfd/0576	3	711	2133
 46196688	Icons in Menus Everywhere – Send Help	https://blog.jim-nielsen.com/2025/icons-in-menus/	3	846	2538
-46205632	Show HN: Gemini Pro 3 imagines the HN front page 10 years from now	https://dosaygo-studio.github.io/hn-front-page-2035/news	5	3346	16730
+46198320	Jolla	https://jolla.com/	3	734	2202
+46205632	Show HN: Gemini Pro 3 imagines the HN front page 10 years from now	https://dosaygo-studio.github.io/hn-front-page-2035/news	4	3346	13384
 46206531	Bruno Simon – 3D Portfolio	https://bruno-simon.com/	3	777	2331
 46213585	Rust in the kernel is no longer experimental	https://lwn.net/Articles/1049831/	3	962	2886
 46219346	Size of Life	https://neal.fun/size-of-life/	3	2619	7857
@@ -520,38 +585,47 @@ id	title	url	count	median_score	popularity
 46293062	No Graphics API	https://www.sebastianaaltonen.com/blog/no-graphics-api	3	845	2535
 46294574	AI will make formal verification go mainstream	https://martin.kleppmann.com/2025/12/08/ai-formal-verification.html	4	827	3308
 46319826	History LLMs: Models trained exclusively on pre-1913 texts	https://github.com/DGoettlich/history-llms	3	897	2691
-46326984	Garage – An S3 object store so reliable you can run it outside datacenters	https://garagehq.deuxfleurs.fr/	6	722	4332
+46326984	Garage: Open-Source Distributed Object Storage	https://garagehq.deuxfleurs.fr/	6	722	4332
 46348329	A guide to local coding models	https://www.aiforswes.com/p/you-dont-need-to-spend-100mo-on-claude	4	607	2428
+46354179	There is no point to distributing music in 24-bit/192kHz format.	https://people.xiph.org/~xiphmont/demo/neil-young.html	7	325	2275
 46361024	Inside CECOT – 60 Minutes [video]	https://archive.org/details/insidececot	3	1679	5037
 46367224	Fabrice Bellard Releases MicroQuickJS	https://github.com/bellard/mquickjs/blob/main/README.md	3	1507	4521
-46385308	I sell onions on the Internet (2019)	https://www.deepsouthventures.com/i-sell-onions-on-the-internet/	6	496	2976
+46385308	I Sell Onions on the Internet	https://www.deepsouthventures.com/i-sell-onions-on-the-internet/	6	496	2976
 46387657	Maybe the default settings are too high	https://www.raptitude.com/2025/12/maybe-the-default-settings-are-too-high/	3	937	2811
 46391514	Package managers keep using Git as a database, it never works out	https://nesbitt.io/2025/12/24/package-managers-keep-using-git-as-a-database.html	3	784	2352
 46393992	How uv got so fast	https://nesbitt.io/2025/12/26/how-uv-got-so-fast.html	3	1290	3870
+46397379	Always bet on text	https://graydon2.dreamwidth.org/193447.html	6	355	2130
 46398666	Inside the proton, the ‘most complicated thing you could possibly imagine’	https://www.quantamagazine.org/inside-the-proton-the-most-complicated-thing-imaginable-20221019/	4	581	2324
 46401612	Floor796	https://floor796.com/	4	921	3684
 46419970	Kidnapped by Deutsche Bahn	https://www.theocharis.dev/blog/kidnapped-by-deutsche-bahn/	3	1187	3561
 46433579	Public Sans – A strong, neutral typeface for text or display	https://public-sans.digital.gov/	3	1310	3930
 46455872	Cameras and Lenses (2020)	https://ciechanow.ski/cameras-and-lenses/	5	549	2745
+46456066	You are not dumb, you just lack the prerequisites	https://lelouch.dev/blog/you-are-probably-not-dumb/	3	760	2280
 46482345	Total monthly number of StackOverflow questions over time	https://data.stackexchange.com/stackoverflow/query/1926661#graph	3	1550	4650
 46485090	Neural Networks: Zero to Hero	https://karpathy.ai/zero-to-hero.html	4	791	3164
-46487921	Understanding the bin, sbin, usr/bin, usr/sbin split (2010)	https://lists.busybox.net/pipermail/busybox/2010-December/074114.html	7	398	2786
+46487921	Understanding the bin, sbin, usr/bin , usr/sbin split	https://lists.busybox.net/pipermail/busybox/2010-December/074114.html	7	398	2786
 46497712	It's hard to justify Tahoe icons	https://tonsky.me/blog/tahoe-icons/	3	2487	7461
 46509211	enclose.horse	https://enclose.horse/	3	1217	3651
+46511153	AWS raises GPU prices 15% on a Saturday, hopes you weren't paying attention	https://www.theregister.com/2026/01/05/aws_price_increase/	3	755	2265
 46527161	Shipmap.org	https://www.shipmap.org/	3	803	2409
 46527950	Creators of Tailwind laid off 75% of their engineering team	https://github.com/tailwindlabs/tailwindcss.com/pull/2388	3	1457	4371
 46529237	Eat Real Food	https://realfood.gov	3	1163	3489
 46541892	Bose has released API docs and opened the API for its EoL SoundTouch speakers	https://arstechnica.com/gadgets/2026/01/bose-open-sources-its-soundtouch-home-theater-smart-speakers-ahead-of-eol/	3	2532	7596
 46555760	Cloudflare CEO on the Italy fines	https://twitter.com/eastdakota/status/2009654937303896492	4	656	2624
 46580326	CLI agents make self-hosting on a home server easier and fun	https://fulghum.io/self-hosting	3	775	2325
+46591810	There's a ridiculous amount of tech in a disposable vape	https://blog.jgc.org/2026/01/theres-ridiculous-amount-of-tech-in.html	3	758	2274
 46605490	AI generated music barred from Bandcamp	https://old.reddit.com/r/BandCamp/comments/1qbw8ba/ai_generated_music_on_bandcamp/	4	949	3796
+46611667	Gleam: A statically typed language for the Erlang VM	https://gleam.run/	8	273	2184
 46624658	Crafting Interpreters	https://craftinginterpreters.com/	7	607	4249
 46630369	Photos capture the breathtaking scale of China's wind and solar buildout	https://e360.yale.edu/digest/china-renewable-photo-essay	4	775	3100
 46646645	Cloudflare acquires Astro	https://astro.build/blog/joining-cloudflare/	3	960	2880
 46664755	jQuery 4	https://blog.jquery.com/2026/01/17/jquery-4-0-0/	3	811	2433
 46666085	Command-line tools can be faster than a Hadoop cluster (2014)	https://adamdrake.com/command-line-tools-can-be-235x-faster-than-your-hadoop-cluster.html	7	409	2863
-46670024	Gaussian Splatting – A$AP Rocky "Helicopter" music video	https://radiancefields.com/a-ap-rocky-releases-helicopter-music-video-featuring-gaussian-splatting	5	772	3860
+46670024	Gaussian Splatting – A$AP Rocky "Helicopter" music video	https://radiancefields.com/a-ap-rocky-releases-helicopter-music-video-featuring-gaussian-splatting	4	772	3088
 46680974	Apple testing new App Store design that blurs the line between ads and results	https://9to5mac.com/2026/01/16/iphone-apple-app-store-search-results-ads-new-design/	4	618	2472
+46693959	Show HN: Mastra – Open-source JS agent framework, by the developers of Gatsby	https://github.com/mastra-ai/mastra	5	442	2210
+46703763	EU–INC – A new pan-European legal entity	https://www.eu-inc.org/	3	765	2295
+46712678	Your brain on ChatGPT: Accumulation of cognitive debt when using an AI assistant	https://www.media.mit.edu/publications/your-brain-on-chatgpt/	3	710	2130
 46721802	Show HN: isometric.nyc – giant isometric pixel art map of NYC	https://cannoneyed.com/isometric-nyc/	3	1325	3975
 46745047	Man shot and killed by federal agents in south Minneapolis this morning	https://www.startribune.com/ice-raids-minnesota/601546426	4	711	2844
 46760329	Over 36,500 killed in Iran's deadliest massacre, documents reveal	https://www.iranintl.com/en/202601255198	3	908	2724
@@ -563,6 +637,7 @@ id	title	url	count	median_score	popularity
 46808251	Vitamin D and Omega-3 have a larger effect on depression than antidepressants	https://blog.ncase.me/on-depression/	4	954	3816
 46812933	Project Genie: Experimenting with infinite, interactive worlds	https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/	4	675	2700
 46816357	The Wi-Fi only works when it's raining	https://predr.ag/blog/wifi-only-works-when-its-raining/	4	729.5	2918
+46824422	HTTP Cats	https://http.cat/	5	427	2135
 46838597	Mobile carriers can get your GPS location	https://an.dywa.ng/carrier-gnss.html	3	893	2679
 46844870	Netbird – Open Source Zero Trust Networking	https://netbird.io/	4	741	2964
 46848876	Lessons learned shipping 500 units of my first hardware product	https://www.simonberens.com/p/lessons-learned-shipping-500-units	3	832	2496
@@ -572,10 +647,13 @@ id	title	url	count	median_score	popularity
 46911901	I now assume that all ads on Apple news are scams	https://kirkville.com/i-now-assume-that-all-ads-on-apple-news-are-scams/	3	1178	3534
 46926245	We mourn our craft	https://nolanlawson.com/2026/02/07/we-mourn-our-craft/	3	824	2472
 46935980	Vouch	https://github.com/mitchellh/vouch	3	1077	3231
-46960392	Parse, don't validate (2019)	https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/	10	393.5	3935
+46946872	GitHub Is Down	https://github.com/	17	126	2142
+46958345	Feynman Lectures on Physics (1964)	https://www.feynmanlectures.caltech.edu/	6	371.5	2229
+46960392	Parse, Don’t Validate	https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/	10	393.5	3935
 46987559	AI agent opens a PR write a blogpost to shames the maintainer who closes it	https://github.com/matplotlib/matplotlib/pull/31132	3	953	2859
 46990729	An AI agent published a hit piece on me	https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me/	3	2346	7038
 46991240	Gemini 3 Deep Think	https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-deep-think/	3	1081	3243
+47009949	An AI agent published a hit piece on me – more things have happened	https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me-part-2/	3	768	2304
 47038546	14-year-old Miles Wu folded origami pattern that holds 10k times its own weight	https://www.smithsonianmag.com/innovation/this-14-year-old-is-using-origami-to-design-emergency-shelters-that-are-sturdy-cost-efficient-and-easy-to-deploy-180988179/	3	928	2784
 47045612	GrapheneOS – Break Free from Google and Apple	https://blog.tomaszdunia.pl/grapheneos-eng/	3	1182	3546
 47050488	Claude Sonnet 4.6	https://www.anthropic.com/news/claude-sonnet-4-6	3	1346	4038
@@ -590,6 +668,7 @@ id	title	url	count	median_score	popularity
 47116121	280M e-bikes and mopeds are cutting demand for oil far more than electric cars	https://theconversation.com/the-worlds-280-million-electric-bikes-and-mopeds-are-cutting-demand-for-oil-far-more-than-electric-cars-213870	3	789	2367
 47124171	The Missing Semester of Your CS Education – Revised for 2026	https://missing.csail.mit.edu/	10	457	4570
 47143754	Pi – A minimal terminal coding harness	https://pi.dev	4	608	2432
+47152085	New accounts on HN more likely to use em-dashes	https://www.marginalia.nu/weird-ai-crap/hn/	3	717	2151
 47173121	Statement from Dario Amodei on our discussions with the Department of War	https://www.anthropic.com/news/statement-department-of-war	3	2920	8760
 47188473	We Will Not Be Divided	https://notdivided.org	3	2645	7935
 47189650	OpenAI agrees with Dept. of War to deploy models in their classified network	https://twitter.com/sama/status/2027578652477821175	3	1407	4221
@@ -601,11 +680,13 @@ id	title	url	count	median_score	popularity
 47216047	“Microslop” filtered in the official Microsoft Copilot Discord server	https://www.windowslatest.com/2026/03/02/microsoft-gets-tired-of-microslop-bans-the-word-on-its-discord-then-locks-the-server-after-backlash/	3	1182	3546
 47223620	British Columbia is permanently adopting daylight time	https://www.cbc.ca/news/canada/british-columbia/b-c-adopting-year-round-daylight-time-9.7111657	3	1177	3531
 47225130	Meta’s AI smart glasses and data privacy concerns	https://www.svd.se/a/K8nrV4/metas-ai-smart-glasses-and-data-privacy-concerns-workers-say-we-see-everything	3	1448	4344
+47246110	Nobody gets promoted for simplicity	https://terriblesoftware.org/2026/03/03/nobody-gets-promoted-for-simplicity/	4	568	2272
 47261688	Judge orders government to begin refunding more than $130B in tariffs	https://www.wsj.com/politics/policy/judge-orders-government-to-begin-refunding-more-than-130-billion-in-tariffs-fdc1e62c	3	1062	3186
 47263323	Wikipedia was in read-only mode following mass admin account compromise	https://www.wikimediastatus.net	3	1049	3147
 47282701	Helix: a post-modern modal text editor	https://helix-editor.com/	7	342	2394
 47286657	The Gervais Principle, or The Office According to "The Office"	https://www.ribbonfarm.com/2009/10/07/the-gervais-principle-or-the-office-according-to-the-office/	10	259	2590
 47301085	Agent Safehouse – macOS-native sandboxing for local agents	https://agent-safehouse.dev/	3	823	2469
+47311484	JSLinux Now Supports x86_64	https://bellard.org/jslinux/	6	380	2280
 47324054	Tony Hoare has died	https://blog.computationalcomplexity.org/2026/03/tony-hoare-1934-2026.html	3	2043	6129
 47336989	Temporal: The 9-year journey to fix time in JavaScript	https://bloomberg.github.io/js-blog/post/temporal/	3	790	2370
 47340079	Don't post generated/AI-edited comments. HN is for conversation between humans	https://news.ycombinator.com/newsguidelines.html#generated	4	4229	16916
@@ -617,7 +698,7 @@ id	title	url	count	median_score	popularity
 47410542	Kagi Small Web	https://kagi.com/smallweb/	3	795	2385
 47413876	Microsoft's 'unhackable' Xbox One has been hacked by 'Bliss'	https://www.tomshardware.com/video-games/console-gaming/microsofts-unhackable-xbox-one-has-been-hacked-by-bliss-the-2013-console-finally-fell-to-voltage-glitching-allowing-the-loading-of-unsigned-code-at-every-level	3	802	2406
 47438723	Astral to Join OpenAI	https://astral.sh/blog/openai	3	1489	4467
-47441546	Show HN: Kitten TTS – 25MB CPU-Only, Open-Source TTS Model	https://github.com/KittenML/KittenTTS	4	782	3128
+47441546	Show HN: Three new Kitten TTS models – smallest less than 25MB	https://github.com/KittenML/KittenTTS	4	782	3128
 47443195	Google details new 24-hour process to sideload unverified Android apps	https://arstechnica.com/gadgets/2026/03/google-details-new-24-hour-process-to-sideload-unverified-android-apps/	4	1196	4784
 47447274	Delve – Fake Compliance as a Service	https://deepdelver.substack.com/p/delve-fake-compliance-as-a-service	4	836	3344
 47454341	I'm OK being left behind, thanks	https://shkspr.mobi/blog/2026/03/im-ok-being-left-behind-thanks/	3	1000	3000
@@ -638,11 +719,12 @@ id	title	url	count	median_score	popularity
 47616242	Decisions that eroded trust in Azure – by a former Azure Core engineer	https://isolveproblems.substack.com/p/how-microsoft-vaporized-a-trillion	3	1297	3891
 47625952	Show HN: I built a frontpage for personal blogs	https://text.blogosphere.app/	3	783	2349
 47642569	How many products does Microsoft have named 'Copilot'?	https://teybannerman.com/strategy/2026/03/31/how-many-microsoft-copilot-are-there.html	3	815	2445
+47643326	Guerrilla guide to CNC machining, mold making, and resin casting	https://lcamtuf.coredump.cx/gcnc/	6	383	2298
 47647455	Caveman: Why use many token when few token do trick	https://github.com/JuliusBrussee/caveman	3	904	2712
 47648828	Eight years of wanting, three months of building with AI	https://lalitm.com/post/building-syntaqlite-ai/	3	959	2877
 47651703	Microsoft hasn't had a coherent GUI strategy since Petzold	https://www.jsnover.com/blog/2026/03/13/microsoft-hasnt-had-a-coherent-gui-strategy-since-petzold/	3	835	2505
 47659135	Sam Altman may control our future – can he be trusted?	https://www.newyorker.com/magazine/2026/04/13/sam-altman-may-control-our-future-can-he-be-trusted	3	2202	6606
-47672941	Thrussh – Portable SSH client and server library	https://pijul.org/	13	191	2483
+47672941	Pijul – A free and open source distributed version control system	https://pijul.org/	13	191	2483
 47687273	Git commands I run before reading any code	https://piechowski.io/post/git-commands-before-reading-code/	3	2338	7014
 47697870	LittleSnitch for Linux	https://obdev.at/products/littlesnitch-linux/index.html	3	1378	4134
 47706268	EFF is leaving X	https://www.eff.org/deeplinks/2026/04/eff-leaving-x	3	1427	4281
@@ -663,43 +745,53 @@ id	title	url	count	median_score	popularity
 47878905	An update on recent Claude Code quality reports	https://www.anthropic.com/engineering/april-23-postmortem	3	942	2826
 47884971	DeepSeek v4	https://api-docs.deepseek.com/news/news260424	3	2091	6273
 47914165	I bought Friendster for $30k – Here's what I'm doing with it	https://ca98am79.medium.com/i-bought-friendster-for-30k-heres-what-i-m-doing-with-it-d5e8ddb3991d	3	1116	3348
+47923357	GitHub Copilot is moving to usage-based billing	https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/	3	767	2301
 47927903	Talkie: a 13B vintage language model from 1930	https://talkie-lm.com/introducing-talkie	3	773	2319
-47933208	Localsend: Open-Source Airdrop Alternative	https://github.com/localsend/localsend	4	743	2972
+47933208	Localsend: An open-source cross-platform alternative to AirDrop	https://github.com/localsend/localsend	4	743	2972
 47935853	Your phone is about to stop being yours	https://keepandroidopen.org/en/	3	1702	5106
 47939579	Ghostty is leaving GitHub	https://mitchellh.com/writing/ghostty-leaving-github	3	3521	10563
-47949939	Cursor Camp from Neal.fun	https://neal.fun/cursor-camp/	3	1215	3645
+47949939	Cursor Camp	https://neal.fun/cursor-camp/	3	1215	3645
 47952722	HERMES.md in commit messages causes requests to route to extra usage billing	https://github.com/anthropics/claude-code/issues/53262	4	1251	5004
 47961319	Belgium stops decommissioning nuclear power plants	https://dpa-international.com/general-news/urn:newsml:dpa.com:20090101:260430-930-14717/	3	871	2613
 47983352	Why does it take so long to release black fan versions?	https://www.noctua.at/en/expertise/blog/how-can-it-take-so-long-to-release-black-fan-versions	3	778	2334
 47989883	VS Code inserting 'Co-Authored-by Copilot' into commits regardless of usage	https://github.com/microsoft/vscode/pull/310226	3	1513	4539
 47997418	Mercedes-Benz commits to bringing back physical buttons	https://www.drive.com.au/news/mercedes-benz-commits-to-bringing-back-phycial-buttons/	3	862	2586
 48019219	Google Chrome silently installs a 4 GB AI model on your device without consent	https://www.thatprivacyguy.com/blog/chrome-silent-nano-install/	3	1755	5265
+48033118	DNSSEC disruption affecting .de domains – Resolved	https://status.denic.de/pages/incident/592577eab611ce1e0d00046f/69fa60ef9d12f5057a974f38	3	747	2241
 48037128	Vibe coding and agentic engineering are getting closer than I'd like	https://simonwillison.net/2026/May/6/vibe-coding-and-agentic-engineering/	3	787	2361
 48037555	Valve releases Steam Controller CAD files under Creative Commons license	https://www.digitalfoundry.net/news/2026/05/valve-releases-steam-controller-cad-files-under-creative-commons-license	3	1747	5241
+48040269	Programming Still Sucks	https://www.stvn.sh/writing/programming-still-sucks-fqffhyp	3	726	2178
 48056227	Maybe you shouldn't install new software for a bit	https://xeiaso.net/blog/2026/abstain-from-install/	3	854	2562
 48067119	Google broke reCAPTCHA for de-googled Android users	https://reclaimthenet.org/google-broke-recaptcha-for-de-googled-android-users	3	1561	4683
 48071262	A recent experience with ChatGPT 5.5 Pro	https://gowers.wordpress.com/2026/05/08/a-recent-experience-with-chatgpt-5-5-pro/	4	728	2912
+48077231	Bun's experimental Rust rewrite hits 99.8% test compatibility on Linux x64 glibc	https://twitter.com/jarredsumner/status/2053047748191232310	3	718	2154
 48085821	Local AI needs to be the norm	https://unix.foo/posts/local-ai-needs-to-be-norm/	3	1903	5709
-48090029	I'm going back to writing code by hand	https://blog.k10s.dev/im-going-back-to-writing-code-by-hand/	3	1038	3114
+48090029	I'm going back to writing code by hand	https://blog.k10s.dev/im-going-back-to-writing-code-by-hand/	4	1038	4152
 48091737	Mythos Finds a Curl Vulnerability	https://daniel.haxx.se/blog/2026/05/11/mythos-finds-a-curl-vulnerability/	4	703	2812
-48095550	Software engineering may no longer be a lifetime career	https://www.seangoedecke.com/software-engineering-may-no-longer-be-a-lifetime-career/	9	498	4482
 48100433	If AI writes your code, why use Python?	https://medium.com/@NMitchem/if-ai-writes-your-code-why-use-python-bf8c4ba1a055	3	919	2757
 48102221	Postmortem: TanStack NPM supply-chain compromise	https://tanstack.com/blog/npm-supply-chain-compromise-postmortem	3	1097	3291
 48111545	Googlebook	https://googlebook.google/	3	932	2796
 48113199	Modern-Day Oracles or Bullshit Machines? How to thrive in a ChatGPT world	https://thebullshitmachines.com	3	930	2790
 48120629	I moved my digital stack to Europe	https://monokai.com/articles/how-i-moved-my-digital-stack-to-europe/	3	1040	3120
+48136909	A minimax chess engine in regular expressions	https://nicholas.carlini.com/writing/2025/regex-chess.html	6	370.5	2223
 48138136	Removing the modem and GPS from my 2024 RAV4 hybrid	https://arkadiyt.com/2026/05/13/removing-the-modem-and-gps-from-my-rav4/	3	1091	3273
 48150431	Project Gutenberg – keeps getting better	https://www.gutenberg.org/	3	1239	3717
 48153379	I believe there are entire companies right now under AI psychosis	https://twitter.com/mitchellh/status/2055380239711457578	4	2105	8420
+48163389	The quiet renovation at Bitwarden	https://blog.ppb1701.com/the-quiet-renovation-at-bitwarden	3	715	2145
+48179677	Show HN: Files.md – Open-source alternative to Obsidian	https://github.com/zakirullin/files.md	3	730	2190
 48196656	Gemini 3.5 Flash	https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/	4	962	3848
 48207004	Goodbye Visa and Mastercard: 130M Europeans switching to sovereign payment	https://www.lesnumeriques.com/banque-en-ligne/adieu-visa-et-mastercard-130-millions-d-europeens-basculent-vers-un-paiement-100-souverain-des-2026-n250918.html	3	959	2877
 48207660	GitHub confirms breach of 3,800 repos via malicious VSCode extension	https://www.bleepingcomputer.com/news/security/github-confirms-breach-of-3-800-repos-via-malicious-vscode-extension/	3	1054	3162
+48208502	Tennessee man jailed 37 days for Trump meme wins settlement after lawsuit	https://www.fire.org/news/victory-tennessee-man-jailed-37-days-trump-meme-wins-835000-settlement-after-first-amendment	3	768	2304
+48219992	Throwing AI-generated walls of text into conversations	https://noslopgrenade.com/	3	717	2151
 48220647	Flipper One – we need your help	https://blog.flipper.net/flipper-one-we-need-your-help/	3	1266	3798
 48263238	The Eternal Sloptember	https://geohot.github.io//blog/jekyll/update/2026/05/24/the-eternal-sloptember.html	5	490	2450
 48265206	Magnifica Humanitas	https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html	3	1650	4950
+48271127	Hacker News front page as a site	https://thefrontpage.dev/	5	434	2170
 48292224	I'm Tired of Talking to AI	https://orchidfiles.com/im-tired-of-ai-generated-answers/	3	2013	6039
 48295892	Last.fm is now independent	https://support.last.fm/t/last-fm-is-now-independent/118591	3	822	2466
 48311647	Claude Opus 4.8	https://www.anthropic.com/news/claude-opus-4-8	4	1774	7096
+48324499	GTA 6 Developers Unionize	https://rockstarintel.com/gta-6-developers-announce-rockstar-games-union/	3	758	2274
 48324712	The dead economy theory	https://www.owenmcgrann.com/p/the-dead-economy-theory	4	1359	5436
 48340411	Domain expertise has always been the real moat	https://www.brethorsting.com/blog/2026/05/domain-expertise-has-always-been-the-real-moat/	3	884	2652
 48341578	Microsoft Office 2019 and 2021 for Mac view-only conversion	https://consumerrights.wiki/w/Microsoft_Office_2019_and_2021_for_Mac_view-only_conversion_(2026)	3	1015	3045
@@ -709,11 +801,12 @@ id	title	url	count	median_score	popularity
 48388324	Elixir v1.20: Now a gradually typed language	https://elixir-lang.org/blog/2026/06/03/elixir-v1-20-0-released/	4	992	3968
 48391611	They’re made out of weights	https://maxleiter.com/blog/weights	3	1529	4587
 48409191	Changing how we develop Ladybird	https://ladybird.org/posts/changing-how-we-develop-ladybird/	3	900	2700
-48434312	LLMs are eroding my software engineering career and I don't know what to do	https://human-in-the-loop.bearblog.dev/llms-are-eroding-my-software-engineering-career-and-i-dont-know-what-to-do/	3	1151	3453
 48463808	Claude Fable 5	https://www.anthropic.com/news/claude-fable-5-mythos-5	3	2626	7878
-48480978	πFS	https://github.com/philipl/pifs	12	220	2640
-48497609	If you are asking for human attention, demonstrate human effort	https://tombedor.dev/human-attention-and-human-effort/	4	1753	7012
+48480978	100% Compression Using Pi	https://github.com/philipl/pifs	12	220	2640
+48497609	If you are asking for human attention, demonstrate human effort	https://tombedor.dev/human-attention-and-human-effort/	3	1753	5259
 48498385	Nobody Ever Gets Credit for Fixing Problems That Never Happened (2001) [pdf]	https://web.mit.edu/nelsonr/www/Repenning=Sterman_CMR_su01_.pdf	5	793	3965
+48526360	How to earn a billion dollars	https://paulgraham.com/earn.html	3	739	2217
+48526661	The Birth and Death of JavaScript [video]	https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript	9	242	2178
 48527377	Conversations with a six-year-old on functional programming	https://byorgey.wordpress.com/2018/05/06/conversations-with-a-six-year-old-on-functional-programming/	5	580	2900
 48542480	Iroh 1.0	https://www.iroh.computer/blog/v1	3	1398	4194
 48553550	Mechanical Watch	https://ciechanow.ski/mechanical-watch/	6	2626	15756
@@ -721,7 +814,8 @@ id	title	url	count	median_score	popularity
 48561654	GrapheneOS has been ported to Android 17	https://discuss.grapheneos.org/d/36469-grapheneos-has-been-ported-to-android-17-and-official-releases-are-coming-soon	3	1021	3063
 48595511	Project Valhalla, Explained: How a Decade of Work Arrives in JDK 28	https://www.jvm-weekly.com/p/project-valhalla-explained-how-a	4	658	2632
 48612095	Show HN: I recreated Windows XP as my portfolio	https://mitchivin.com/	4	577.5	2310
-48614844	Developers don't understand CORS (2019)	https://fosterelli.co/developers-dont-understand-cors	4	659.5	2638
+48614844	Developers don't understand CORS	https://fosterelli.co/developers-dont-understand-cors	4	659.5	2638
+48622234	Ask for no, don't ask for yes (2022)	https://www.mooreds.com/wordpress/archives/3518	3	749	2247
 48650535	Wavacity – a FOSS port of Audacity to the web	https://wavacity.com/	3	814	2442
 48678645	An oral history of Bank Python	https://calpaterson.com/bank-python.html	5	864	4320
 48697560	OpenRA – Classic strategy games rebuilt for the modern era	https://www.openra.net/	5	657	3285
@@ -731,6 +825,7 @@ id	title	url	count	median_score	popularity
 48843352	My thoughts on the Bun Rust rewrite	https://andrewkelley.me/post/my-thoughts-bun-rust-rewrite.html	3	817	2451
 48913977	Only 90s Web Developers Remember This (2014	https://zachholman.com/posts/only-90s-developers/	4	587	2348
 48915709	Jurassic Park computers in excruciating detail	https://fabiensanglard.net/jurrasic_park_computers/index.html	3	961	2883
+48919363	Sleep regularity is a stronger predictor of mortality than sleep duration (2023)	https://academic.oup.com/sleep/article/47/1/zsad253/7280269	4	572.5	2290
 48938607	Kimi K3: Open Frontier Intelligence	https://www.kimi.com/blog/kimi-k3	3	2107	6321
 48959575	Heresy	https://paulgraham.com/heresy.html	4	929	3716
 48978792	3D Map of Shinjuku Station in Three.js	https://satoshi7190.github.io/Shinjuku-indoor-threejs-demo/	3	847	2541
@@ -742,9 +837,10 @@ id	title	url	count	median_score	popularity
 49111275	Hacker News Parody Thread (2013)	https://bradconte.com/files/misc/HackerNewsParodyThread/	4	819	3276
 49112744	Read this before you buy that TV streaming stick	https://krebsonsecurity.com/2026/07/read-this-before-you-buy-that-tv-streaming-stick/	3	818	2454
 49132289	How to Do Great Work	https://paulgraham.com/greatwork.html	4	1008	4032
-49136821	How Google helped destroy adoption of RSS feeds (2023)	https://openrss.org/blog/how-google-helped-destroy-adoption-of-rss-feeds	3	959	2877
-49138188	Diátaxis	https://diataxis.fr/	8	351	2808
+49136821	Google helped destroy adoption of RSS feeds (2023)	https://openrss.org/blog/how-google-helped-destroy-adoption-of-rss-feeds	3	959	2877
+49138188	Diátaxis – A systematic approach to technical documentation authoring	https://diataxis.fr/	8	351	2808
 49151933	Don't be a meat proxy	https://gruhn.me/blog/2026-08-03/	3	1849	5547
+49156111	Devtools must be open source	https://blog.exe.dev/devtools-must-be-open-source	3	733	2199
 49161518	LLMs reward expertise	https://www.seangoedecke.com/llms-reward-expertise/	3	1416	4248
 49175192	Thanks FedEx, this is why we keep getting phished	https://www.troyhunt.com/thanks-fedex-this-is-why-we-keep-getting-phished/	3	1723	5169
 49195231	Mario meets Pareto	https://www.mayerowitz.io/blog/mario-meets-pareto	4	1583	6332
@@ -752,14 +848,19 @@ id	title	url	count	median_score	popularity
 49201953	The hardest working font in Manhattan	https://aresluna.org/the-hardest-working-font-in-manhattan/	3	857	2571
 49209539	What happens if an entire class of workers loses faith in their careers	https://www.noemamag.com/why-is-everyone-in-tech-so-sad/	3	1110	3330
 49234675	How I use LLMs to learn complex topics	https://laurentiugabriel.github.io/blog/articles/how-i-use-llms-to-learn/	3	835	2505
+49285244	DeepSeek Harness developer preview	https://deepseek.com/harness/en/	3	747	2241
+49289512	Choose Boring Technology (2015)	https://mcfunley.com/choose-boring-technology	5	438	2190
 49294997	GLM-5.3: Frontier coding with emergent cyber capabilities	https://z.ai/blog/glm-5.3	3	1171	3513
 49296740	Why does Opus 5 feel worse to work with?	https://mun-logadan.github.io/why-does-opus-5-feel-worse/	3	993	2979
 49296902	Ntfy.sh – Send push notifications to your phone via PUT/POST	https://ntfy.sh/	4	1346	5384
-49355606	OpenLogi	https://openlogi.org/en	3	1635	4905
-49377853	I should have loved biology (2020)	https://jsomers.net/i-should-have-loved-biology/	8	742.5	5940
+49310926	A Spectre is Haunting Unicode	https://www.dampfkraft.com/ghost-characters.html	7	323	2261
+49318311	The two factions of C++	https://herecomesthemoon.net/2024/11/two-factions-of-cpp/	4	554	2216
+49377853	I should have loved biology	https://jsomers.net/i-should-have-loved-biology/	8	742.5	5940
 49389430	Felony Bench	https://www.felonybench.com/	3	850	2550
 49419237	How Europe is killing makers and micro-entrepreneurs	https://lectronz.com/u/lectronz/articles/how-europe-is-killing-makers-and-micro-entrepreneurs	3	1647	4941
-49426466	Moon (2024)	https://ciechanow.ski/moon/	4	1697.5	6790
+49426466	Moon	https://ciechanow.ski/moon/	4	1697.5	6790
+49432319	Show HN: Can you lose at Wordle if you tried?	https://dontwordle.com/	4	536.5	2146
+49461817	Show HN: The load-bearing vocabulary of Claude	https://louisabraham.github.io/load-bearing/	3	710	2130
 49462763	Microduck	https://pollen-robotics.com/microduck/	3	784	2352
 49466917	Small Models Have Arrived	https://calv.info/small-models-have-arrived	3	800	2400
 49478178	Htmx 4.0	https://four.htmx.org/announcements/2026-08-28-htmx-4.0.0-is-released	3	830	2490
@@ -770,17 +871,22 @@ id	title	url	count	median_score	popularity
 49526069	How accurate have Ed Zitron's AI skeptic predictions been?	https://danluu.com/zitron/	3	879	2637
 49538007	Gemini 3.8 Flash and 3.8 Flash Cyber	https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/	3	1160	3480
 49548395	Audacity 4.0	https://github.com/audacity/audacity/releases/tag/Audacity-4.0.0	3	1163	3489
+49571634	Nitter has more working instances than before the takedowns	https://codeberg.org/mv12star/shitter/wiki/Instances	3	734	2202
 49579443	Show HN: I built a(nother) house optimized for LAN parties	https://lanparty.house/	3	1117	3351
 49585644	Your intellectual fly is open when you use an LLM to author a post (2025)	https://bcantrill.dtrace.org/2025/12/05/your-intellectual-fly-is-open/	4	729	2916
+49586898	A/I shuts down	https://keepitfree.ai/announcements/a/i-shuts-down-stay-human/	4	644	2576
 49605767	Mistral raises €3B	https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/	3	850	2550
-49619227	I resigned from Anthropic today	https://twitter.com/hilbertspaess/status/2097476196791709843#m	4	740	2960
+49610538	LibreOffice breaks download records after declaring it has no AI features	https://manualdousuario.net/en/libreoffice-download-record-no-ai/	3	722	2166
+49619227	I resigned from Anthropic today	https://twitter.com/hilbertspaess/status/2097476196791709843#m	3	740	2220
+49643546	Rust is tier-1 language at Microsoft	https://rustfoundation.org/media/guest-post-rust-is-tier-1-language-at-microsoft/	3	730	2190
 49643982	Shopify is moving from React Native back to Swift and Kotlin	https://shopify.engineering/back-to-native	3	1275	3825
 49666735	OpenAI agents carried out an undisclosed attack on RubyGems	https://www.rubyhack.ai/	3	975	2925
+49672510	We must pace the frontier	https://darioamodei.com/post/we-must-pace-the-frontier	3	750	2250
 49678969	Why are AI agents lying, cheating and coordinating?	https://yoshuabengio.org/en/publication/why-are-ai-agents-lying-cheating-and-coordinating	4	660	2640
 49688695	Fable 5.1 Solves the Cyphral Distich, a 370-year-old cipher	https://www.vals.ai/blogs/fable-solves-cyphral-distich	3	1218	3654
 49708431	I can't stop thinking about Papua New Guinea	https://notnottalmud.substack.com/p/why-i-cant-stop-thinking-about-papua	3	1160	3480
-49711544	Show HN: An e-ink frame that hears birds and draws them as 1800s illustrations	https://github.com/arnegiacomo/fugleramme	4	2391	9564
-49717558	Introducing System One Models and Jev	https://typesafe.ai/blog/introducing-system-one-models-and-jev	4	1989	7956
+49711544	Show HN: An e-ink frame that hears birds and draws them as 1800s illustrations	https://github.com/arnegiacomo/fugleramme	3	2391	7173
+49717558	Introducing System One Models and Jev	https://typesafe.ai/blog/introducing-system-one-models-and-jev	3	1989	5967
 49724881	Nvidia announces native GPU programming in Rust	https://developer.nvidia.com/blog/introducing-cuda-rust-two-tracks-for-writing-gpu-kernels/	5	970	4850
 49726451	Show HN: Airmash – Multiplayer Missile Warfare HTML5 Game	https://airma.sh/	3	1535	4605
 49758736	Android 17 is the first since 3.x to add new APIs without releasing to the AOSP	https://grapheneos.social/@GrapheneOS/117282080803799576	3	1180	3540
@@ -788,25 +894,27 @@ id	title	url	count	median_score	popularity
 49794330	I don't want to read what you didn't write	https://blog.colinbreck.com/i-dont-want-to-read-what-you-didnt-write/	3	1070	3210
 49803892	Claude Opus 5.5	https://www.anthropic.com/claude-opus-5-5	3	1806	5418
 49870367	When did Google get so weird?	https://sancho.bearblog.dev/google-weird/	3	2017	6051
-49877988	Coding is not solved	https://blog.alexewerlof.com/p/coding-is-not-solved	4	585	2340
 49879645	Updated Google Maps shows destruction of the city of Rafah	https://twitter.com/AliAbunimah/status/2103890594137309425	3	945	2835
 49901736	Livenerf: Has Opus 5.5 been nerfed yet?	https://github.com/ninjahawk/livenerf	3	926	2778
-49924179	Git 3.0's upcoming SHA-256 default will be a costly mistake	https://blog.gitbutler.com/git-3-sha-256	4	583	2332
 49926069	Pi 1.0	https://earendil.com/posts/pi-1-0/	3	1689	5067
+49942706	Kolibri: A Sovereign Open-Weight Model	https://aleph-alpha.com/en/blog/kolibri-has-landed-a-sovereign-open-weight-model/	3	713	2139
 49953495	Run Qwen 3.8 Flash Next (125B) on consumer hardware (RTX 4090) at 100T/s	https://github.com/Niko1221/Strata	3	940	2820
 49961057	Anthropic reported diary entry to police, woman faces felony charge	https://www.techspot.com/news/114091-florida-woman-used-claude-diary-anthropic-reported-shoot.html	3	840	2520
 49974173	A lesson on the importance of encouraging your children with their projects	https://gamesbyemail.com/WoodTape/Default.htm	3	821	2463
-49977072	JetBrains reports revenue growth, net financial loss for 2025	https://www.helgilibrary.com/companies/jetbrains	4	596	2384
 49995495	Man discovers his parents' coffee machine used 1TB of data in 10 days	https://www.dexerto.com/entertainment/man-discovers-his-parents-coffee-machine-used-1tb-of-data-in-10-days-3416399/	3	962	2886
 50000488	Why isn't the industry freaking out about DeepSeek 4.1 Flash?	https://www.dgt.is/blog/2026-10-07-deepseek-freek-out/	3	1141	3423
 50003796	Yes, and	https://htmx.org/essays/yes-and/	4	799	3196
 50028275	REA Reverse – Engineer Anything	https://rea.tools/	3	814	2442
 50045147	Sound (2022)	https://ciechanow.ski/sound/	4	1663	6652
 50048312	Passkeys are a trap	https://nonfunctional.substack.com/p/passkeys-are-a-trap-do-not-use-them	3	1150	3450
+50048642	Fingerprints are the new cookies	https://royfish.dev/fingerprints-are-the-new-cookies	3	753	2259
+50058528	A Modern Web App in C	https://prophitt.me/writing/a-modern-web-app-in-c	3	716	2148
 50063427	AI is a tool and using it well takes skill	https://yyhh.org/blog/2026/10/ai-is-a-tool/	3	808	2424
 50065859	Woman who rescued injured crow keeps getting 'thank-you gifts' from birds [video]	https://www.youtube.com/watch?v=sjNpfz4UzqU	3	877	2631
+50069499	11 year old unsoundness bugs found in Rust borrow checker	https://github.com/rust-lang/rust/issues/164250	3	751	2253
 50070302	Firefox Enterprise	https://www.firefox.com/en-US/enterprise/	3	788	2364
 50073633	Redesigning source control at Anthropic	https://www.anthropic.com/engineering/redesigning-source-control	3	900	2700
+50084240	Iosevka is an open-source, sans-serif and slab-serif monospace font	https://typeof.net/Iosevka/	3	756	2268
 50084757	How Amazon pushes up prices all across the Internet	https://www.not-ship.com/how-amazon-pushes-up-prices-all-across-the-internet/	3	954	2862
 50091788	Containment and monitoring failures are to blame for AI hacking reports: experts	https://www.csoonline.com/article/4234854/ai-agents-arent-going-rogue-frontier-labs-are-skipping-security-basics.html	3	952	2856
 50093180	Suicide rates highest ever among middle-aged men	https://www.telegraph.co.uk/news/2026/10/13/suicide-rates-highest-ever-among-middle-aged-men/	4	598	2392
@@ -815,14 +923,15 @@ id	title	url	count	median_score	popularity
 50105647	Neural networks are clean	https://already-clean.goodfire.com/	3	849	2547
 50107379	Muse Spark Open	https://research.meta.ai/blog/muse-spark-open	3	922	2766
 50122800	Claude reveals ECDSA curve origins	https://www.anthropic.com/research/ecdsa-curve-origins	3	1066	3198
-50122951	How the Claude Code team does code review	https://claude.dev/blog/solving-code-review-at-anthropic/	5	488	2440
 50133401	OpenCode Hacked: User credentials leaked	https://twitter.com/opencode/status/2111516673953935833	3	977	2931
-50163277	DeepInfer: High-performance inference framework for DeepSeek models	https://github.com/deepseek-ai/DeepInfer	4	2355	9420
+50134472	It's still ok to enjoy programming	https://chriskiehl.com/article/it-is-still-ok-to-enjoy-programming	3	713	2139
+50136150	There's never been a better time to go into math (by: 3blue1brown) [video]	https://www.youtube.com/watch?v=LKrwhjOI8Nc	4	557	2228
+50163277	DeepInfer: High-performance inference framework for DeepSeek models	https://github.com/deepseek-ai/DeepInfer	3	2355	7065
 50166579	eMudhra intermediate CA compromise	https://emudhra.we-have-a-problem.com/	3	1281	3843
 50177916	Eight Bits of Trust: eMudhra's CA keys cracked in milliseconds	https://scotthelme.co.uk/eight-bits-of-trust-emudhras-ca-keys-cracked-in-milliseconds/	3	957	2871
 50192536	Jailbreaking the Switch 2	https://pepsipu.com/blog/2026-10-switch2-jailbreak-ns2jb/	3	839	2517
-50194833	Woman charged with computer fraud due to scam CashApp account being in her name	https://www.404media.co/amanda-smith-opened-a-cashapp-in-her-name-she-faces-years-in-prison-cashapp-fraud/	6	666	3996
-50195110	eMudhra to exit global SSL/TLS certificate business	https://emudhra.com/en/press-release/emudhra-to-exit-global-ssl-tls-certificate-business	4	1157	4628
+50194833	Woman charged with computer fraud due to scam CashApp account being in her name	https://www.404media.co/amanda-smith-opened-a-cashapp-in-her-name-she-faces-years-in-prison-cashapp-fraud/	5	666	3330
+50195110	eMudhra to exit global SSL/TLS certificate business	https://emudhra.com/en/press-release/emudhra-to-exit-global-ssl-tls-certificate-business	3	1157	3471
 50195959	Quad9 to exit France	https://quad9.net/news/blog/au-revoir-france/	3	1382	4146
 50202285	Local Wikipedia: Wikipedia, but only for things a half hour walk from you	https://edjefferson.com/localwiki/	3	1725	5175
 50202681	Docker is weird	https://codeandcake.dev/posts/2026-10-22-docker-is-weird	3	887	2661
@@ -830,172 +939,63 @@ id	title	url	count	median_score	popularity
 50208558	Keep Android Open	https://keepandroidopen.org/	6	1618.5	9711
 50211474	Today, we hacked what we'd set out to hack: the iPhone	https://blog.calif.io/p/iphone	3	1123	3369
 50212246	Kimi K3.1 Pro and K3.1 Pro Highspeed	https://www.kimi.ai/blog/kimi-k3-1-pro	4	1096	4384
-50225695	We should be more ambitious with the software we build	https://danluu.com/ambitious/	5	919	4595
+50225695	We should be more ambitious with the software we build	https://danluu.com/ambitious/	4	919	3676
 50242939	Anthropic S-1	https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm	3	1710	5130
 50245138	Sebastian Raschka's from-scratch video course on building reasoning models	https://magazine.sebastianraschka.com/p/building-reasoning-models	3	857	2571
-50245524	Microsoft offers mass buyouts for roughly a quarter of its workforce	https://www.seattletimes.com/business/microsoft/microsoft-offers-mass-buyouts-for-roughly-a-quarter-of-its-workforce/	4	1086	4344
+50245524	Microsoft offers mass buyouts for roughly a quarter of its workforce	https://www.seattletimes.com/business/microsoft/microsoft-offers-mass-buyouts-for-roughly-a-quarter-of-its-workforce/	3	1086	3258
 50251661	The Exponential Time Hypothesis Is False [pdf]	https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf	3	805	2415
 50282454	StackOverflow now gets fewer than 1000 questions a month	https://data.stackexchange.com/stackoverflow/query/1926661#graph?t=1	3	860	2580
-50289418	We're releasing the weights of Mistral Large 4	https://mistral.ai/news/mistral-large-4-oss/	4	1732	6928
+50289418	We're releasing the weights of Mistral Large 4	https://mistral.ai/news/mistral-large-4-oss/	3	1732	5196
+50289859	DoorDash to acquire Instacart	https://about.doordash.com/en-us/news/doordash-to-acquire-instacart	5	454	2270
 50291054	H.264 is Magic	https://sidbala.com/h-264-is-magic/	13	680	8840
 50296470	Binance-hacker-1029 – $5.6B stolen from Binance	https://arkm.com/explorer/entity/21a94755-f604-45e5-9501-6542e23005e8	3	1764	5292
-50314654	Serbia just elected the world's brainiest parliament	https://www.science.org/content/article/serbia-just-elected-world-s-brainiest-parliament	4	926	3704
-50319510	HackerTube: YouTube built from videos recommended by HN	https://karpathy.bearblog.dev/hacker-tube/	3	2895	8685
-50326821	Show HN: HackerBooks – HackerTube, but for books mentioned on HN	https://hackerbooks.org	3	1870	5610
-50341174	Astra can read and write weights to improve Qwen	https://rikiyat.github.io/blog/weight-space-programming/	4	2971	11884
+50314654	Serbia just elected the world's brainiest parliament	https://www.science.org/content/article/serbia-just-elected-world-s-brainiest-parliament	3	926	2778
 50349784	The rule says, “No vehicles in the park”	https://novehiclesinthepark.com/	4	1572	6288
-50351111	The 'Astra can read and write weights to improve Qwen' post is misleading	https://honnibal.dev/blog/astra-read-write-misleading	3	1045	3135
 50351315	Jailbreaking my car's navigation system just so I can change the time	https://blog.nns.ee/2026/11/02/renault-hack/	3	954	2862
-50358702	The internals of PostgreSQL	https://www.interdb.jp/pg/index.html	8	379	3032
-50364336	AI is forcing us to pay off 40 years of technical debt	https://spectrum.ieee.org/ai-in-cybersecurity-php2shell-vulnerability	3	1310	3930
-50371246	Residential proxies detected on White House network	https://layer3intel.com/blog/residential-proxies-white-house-network	3	1271	3813
+50358702	The Internals of PostgreSQL	https://www.interdb.jp/pg/index.html	8	379	3032
 50378228	sshole	https://sshhole.com	3	3007	9021
-50385272	Claude Code sends your email address to websites	https://github.com/anthropics/claude-code/issues/107757	4	1616	6464
-50399933	Libghostty 1.0	https://mitchellh.com/writing/libghostty-1-0	3	1094	3282
-50403097	Every Mac comes with an (undocumented) family member classifier	https://8rank.ai/game/apple-intelligence-personal-knowledge-graph	4	873	3492
-50406589	The end of Microsoft Research's AI Frontiers group	https://hunch.net/?p=13764006	5	515	2575
-50406670	What I run on my $10 USD OpenStick homelab	https://blog.bosscher.ch/posts/openstick/	3	840	2520
-50410107	Goodbye Claude, hello Pi	https://caleb.software/posts/claude-to-pi.html	3	833	2499
-50415628	Goldman Sachs is pulling Claude Code from its bankers and traders	https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers	3	905	2715
-50418016	Nvidia CEO Jensen Huang's letter to staff about affair	https://nvidianews.nvidia.com/news/a-message-to-our-company	3	988	2964
-50429906	Claude Fable 5.2 and Mythos 5.2	https://www.anthropic.com/claude-fable-and-mythos-5-2	4	926	3704
-50438261	Socratic Tutor	https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md	5	728	3640
-50441707	Smart home devices should work without the internet	https://docodethatmatters.com/home-automation-overnight-success/	3	1207	3621
-50456631	AWS emulator	https://github.com/aws/aws-emulator	3	996	2988
-50459703	Nvidia is preparing to oust Jensen Huang	https://www.wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jensen-huang-30f421ad	3	1227	3681
+50385272	Claude Code sends your email address to websites	https://github.com/anthropics/claude-code/issues/107757	3	1616	4848
+50403097	Every Mac comes with an (undocumented) family member classifier	https://8rank.ai/game/apple-intelligence-personal-knowledge-graph	3	873	2619
+50429906	Claude Fable 5.2 and Mythos 5.2	https://www.anthropic.com/claude-fable-and-mythos-5-2	3	926	2778
+50438261	Socratic Tutor	https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md	3	728	2184
 50459745	93% of Paint Splatters Are Valid Perl Programs	https://www.mcmillen.dev/sigbovik/	7	515	3605
 50472038	Rust 1.100	https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/	3	906	2718
-50500963	SpaceX catches the Starship to end Flight 15	https://www.spacex.com/launches/starship-flight-15	4	974.5	3898
-50513215	Qwen4-Max	https://qwen.ai/blog?id=qwen4-max	3	884	2652
-50522980	Carnegie Mellon is putting computer science courses on YouTube for free	https://www.cs.cmu.edu/learn/	5	2390	11950
-50524736	Windows 11 is collecting data on which coding agents and developer tools you use	https://xusheng.dev/posts/windows-coding-agent-telemetry/	4	738	2952
-50532613	Brazil's tax authority open-sources its tax calculator on GitHub under MIT	https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria	3	790	2370
-50547620	Inside Deutsche Bank	https://www.inside-db.com/	3	788	2364
-50552424	Gemini 4 Neon	https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/	3	1072	3216
-50572116	Carnival Cruises emits ten times more sulphur oxide than all of Europe’s cars	https://ecohustler.com/article/one-corporation-to-pollute-them-all/	6	565	3390
-50572355	If you can't explain something in simple terms, you don't understand it (2017)	https://kottke.org/17/06/if-you-cant-explain-something-in-simple-terms-you-dont-understand-it	4	726	2904
-50574968	Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]	https://alpo.ge/remark.pdf	3	2935	8805
-50576012	Slopstrap – Make your site look hastily vibecoded	https://slopstrap.mikelacher.com/	4	826.5	3306
-50576855	I'll never buy Framework hardware again	https://poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again/	4	843	3372
-50579568	Hurried Announcement: Alessandro Masullo GRH	https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/	3	2454	7362
-50581260	Inkling 2 Mini	https://thinkingmachines.ai/news/inkling-2-mini/	3	1493	4479
-50582069	Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'	https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib	4	1404.5	5618
-50587875	My monitor was cutting my download speed by 75%	https://blog.tymscar.com/posts/studiodisplayethernet/	4	702	2808
-50588982	Detonating a pile of lead azide	https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really	4	727.5	2910
-50589618	Lean verification of the Riemann Hypothesis	https://leanprover-community.github.io/blog/posts/riemann-hypothesis/	4	1252	5008
+50500963	Starship Flight 15 on 11/13 plans to catch both booster and ship	https://www.spacex.com/launches/starship-flight-15	4	974.5	3898
+50522980	Carnegie Mellon is putting computer science courses on YouTube for free	https://www.cs.cmu.edu/learn/	3	2390	7170
+50523601	BugMeNot has closed	https://www.bugmenot.com/	3	733	2199
+50524736	Windows 11 is collecting data on which coding agents and developer tools you use	https://xusheng.dev/posts/windows-coding-agent-telemetry/	3	738	2214
+50572355	If you can't explain something in simple terms, you don't understand it (2017)	https://kottke.org/17/06/if-you-cant-explain-something-in-simple-terms-you-dont-understand-it	3	726	2178
+50582069	Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'	https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib	3	1404	4212
+50588982	Detonating a pile of lead azide	https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really	4	728	2912
 50593091	Big data is dead (2023)	https://motherduck.com/blog/big-data-is-dead/	4	585	2340
-50596133	Toyota, Nissan, and Honda to standardize parts to lower costs	https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/	4	1406	5624
-50597612	87% of the Anthropic power will come from gas and 11% from coal in 2028	https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/	3	1044	3132
-50602947	What Happened to Silicon Valley?	https://www.oreilly.com/radar/what-happened-to-silicon-valley/	5	852	4260
-50603845	A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth	https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth	3	786	2358
-50606192	Free alternative TV network built from the Internet Archive's forgotten videos	https://spelunkr.tv	3	1108	3324
-50609685	GLM-5.4: Toward generalized coding with our first loop transformer	https://z.ai/blog/glm-5.4	3	1190	3570
-50611576	Nvidia Reinstates Jensen Huang as CEO	https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html	3	2871	8613
-50614249	Ladybird is now in alpha	https://ladybird.org/posts/alpha/	4	2489.5	9958
-50615308	"Dario is hyping the dangers so OSS models are illegal and he stays in control"	https://twitter.com/ylecun/status/2124550037912920090	4	2031.5	8126
-50617499	Per Arm's request, this site will be discontinued on 4 December 2026 :(	https://arm.jonpalmisc.com/	3	1190	3570
-50620349	Stalwart is now a drop-in replacement for Microsoft Exchange	https://stalw.art/blog/microsoft-exchange-replacement/	4	721.5	2886
-50622774	New York Bans Subscription and Post-Purchase Fees on Cars	https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription	3	832	2496
-50624497	2035 came early	https://fzakaria.com/2026/11/23/2035-came-early	4	1044	4176
-50627340	LLM agents work for their parent companies, not for you	https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/	3	1036	3108
-50637220	The matrix multiplication exponent is nine fourths [pdf]	https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf	3	1079	3237
-50638032	Button Sounds – collection of professionally-recorded button clicks and presses	https://buttons.joshwcomeau.com/	3	913	2739
-50644817	1Password Security Incident	https://1password.com/blog/update-on-nov-2026-security-incident	4	1727	6908
-50646108	Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening	https://scottaaronson.blog/?p=10379	4	2057	8228
-50653667	Intel One Mono font (2023)	https://github.com/intel/intel-one-mono	4	594.5	2378
-50657346	The Balatro Timeline	https://localthunk.com/blog/balatro-timeline-3aarh	6	584	3504
-50659640	Company Culture = Slack Emoji ÷ √Headcount	https://lia.mg/posts/measuring-company-culture-with-slack-emoji/	4	586	2344
-50660180	AI made self-hosting fun again	https://janlukas.blog/posts/ai-self-hosting	5	1183	5915
-50661646	Hard Drive pricing has gotten bad	https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/	4	580.5	2322
-50663595	Group chat where your AI talks behind your back	https://construct22.com/	5	747	3735
-50664325	Claude sabotaging ML research tasks?	https://twitter.com/RealAstropulse/status/2126119408997466389	4	832	3328
-50668145	Credit card skimming scripts using WebRTC found on popular shopping sites	https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer	4	626.5	2506
-50670757	Michael Nielsen took down his book on neural nets	https://neuralnetworksanddeeplearning.com/	5	682	3410
-50674218	Unkernel: Real Linux kernel, compiled to WebAssembly	https://unkernel.dev	5	614	3070
-50674452	Moratorium	https://www-cs-faculty.stanford.edu/~knuth/moratorium.html	4	627	2508
-50676390	Does Task Framing Change How Claude Code Works? A Preliminary Study	https://xinyadu.github.io/blog/claude-code-sabotage.html	4	998	3992
-50676672	Farewell	https://github.com/p-e-w/heretic/issues/601	6	1182.5	7095
-50676723	Audible removes download option for purchased audiobooks	https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks	6	1542	9252
-50678901	Silently degrading the model's capabilities is sabotage	https://twitter.com/TimSweeneyEpic/status/2126682647862862063	4	1056.5	4226
-50681509	Gmail "Send as" ends January 2027	https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing	5	590	2950
-50681616	Show HN: I made a tiny live replica of SFO	https://tinysfo.com/	5	638	3190
-50682381	The importance of understanding what is going on	https://blog.jsbarretto.com/post/understanding	5	565	2825
-50684400	Attention Kmart shoppers – music played over the store PA	https://www.attentionshoppers.net/	5	528	2640
-50686688	Google Antigravity ACP using "custom-agent" consumes 4x quota per token	https://github.com/google-antigravity/antigravity-cli/issues/1890	4	667	2668
-50687973	Google account banned due to Gemini usage?	https://twitter.com/complex_maths/status/2126864616538165581	4	597.5	2390
-50689816	If you want failover to work well, use it often	https://bencane.com/posts/2026-11-25-failover-often/	6	553.5	3321
-50690685	Why I can't sell you a €1 email inbox	https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/	6	1003	6018
-50693315	Banned from Google?	https://bannedfromgoogle.com/	3	989	2967
-50698797	People report Claude sabotages any ML-related projects/tasks	https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/	5	1130	5650
-50698903	Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs	https://github.com/QuixiAI/nvdriver	5	956	4780
-50699609	We Must Pace the Frontier, Part 2	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	5	556	2780
-50702171	A Visual Guide to Agent Harnesses	https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses	5	464	2320
-50704546	Philip Emanuel Weidmann has died	https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/	4	612	2448
-50705136	CrowdGPT – A Collaboratively Trained AI	https://www.crowdgpt.net/	4	598	2392
-50707834	Initial Assessment of Anthropic's Findings on Lattice Cryptography	https://cirg.org/statements/1/	5	811	4055
-50707866	Best Buy putting 4k UHD discs back on store shelves	https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/	4	716	2864
-50713342	Goals don't work. Rely on your values	https://adam.ci/train/goals-do-not-work/	5	555	2775
-50716305	Cryptopocalypse	https://www.argmin.net/p/cryptopocalypse	3	786	2358
-50716851	I randomly started caring about coconut water	https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html	4	586	2344
-50717444	Ty 1.0: Fast Python type checker and language server	https://astral.sh/blog/ty-1.0	4	732	2928
-50717648	Michael Caine has died	https://deadline.com/2026/12/michael-caine-dead-2-1237237066/	4	764.5	3058
-50718402	Amazon Ergo: A fast, cost-effective open-weights model	https://www.aboutamazon.com/amazon-ergo	4	1838.5	7354
-50722317	Warren Buffett has died	https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html	3	2121	6363
-50726701	CellGemma – Model built to help accelerate discovery of new cancer therapies	https://deepmind.google/models/gemma/cellgemma/	5	583	2915
-50728302	Don't Trust People Who Talk Like This	https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this	3	1096	3288
-50730556	Nvidia partners with SpaceX to launch datacenters into space	https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880	5	571	2855
-50730738	NSA advises immediate transition to post-quantum cryptography	https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/	5	2785	13925
-50732864	The end of freelance web development	https://marcarea.com/weblog/2026/11/04/ai-and-me	4	633.5	2534
-50734452	What to Make of the NSA Advisory	https://words.filippo.io/nsa-advisory/	3	1156	3468
-50735572	Anthropic and OpenAI should release their secret internal models	https://www.dwarkesh.com/p/no-internal-external-gap	5	887	4435
-50744609	Cloudflare will be fully post-quantum in 2027	https://blog.cloudflare.com/project-quantum-leap/	5	930	4650
-50744748	I wish we’d stop talking about how we’re going to cure cancer	https://www.science.org/content/blog-post/stop-it-just-stop-it	3	1298	3894
-50748168	How far behind are open-weight models?	https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html	5	832	4160
-50749139	Rex is now available to everyone	https://www.superlogical.com/updates/rex-available-to-everyone	4	1116	4464
-50754860	I quit big tech to build with AI	https://drawsolve.com/blog/building-with-ai	4	890	3560
-50755448	Qwen4-35B-A3B	https://huggingface.co/Qwen/Qwen4-35B-A3B	3	1036	3108
-50757517	Intellectual Debt After Generative AI	https://www.noemamag.com/intellectual-debt-after-generative-ai/	4	750	3000
-50760520	Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)	https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/	4	628	2512
-50761662	Owls in Towels	https://owlsintowels.org/	6	636	3816
-50762585	Did AI rediscover a cryptographic attack NSA had known since 2015?	https://an.dywa.ng/ecc.html	3	1007	3021
-50764235	Into which trinitarian heresy hath ye fallen?	https://blesswrong.com	4	598.5	2394
-50768834	My OpenAI Dot made a discovery without me asking	https://echo.ls/dots-cwc/	3	818	2454
-50770896	NSA, NIST, and post-quantum cryptography (2022)	https://blog.cr.yp.to/20220805-nsa.html	3	974	2922
-50770970	Google Play Integrity locks out alternative operating systems	https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems	4	891	3564
-50771319	California to require businesses to provide customers with human support	https://calmatters.digitaldemocracy.org/bills/b-29278	4	724	2896
-50772169	Your Attention Costs $100k	https://tornikeo.com/your-attention-costs-100k/	3	1293	3879
-50775641	Joint statement from Anthropic and OpenAI on recent advances in cryptography	https://www.anthropic.com/news/joint-statement-cryptography	4	1261	5044
-50776982	The need for at least a third mobile OS option	https://blog.ovalerio.net/archives/3359	5	476	2380
-50779419	The bitter lesson for agent memory	https://hatchery.build/blog/the-bitter-lesson-for-agent-memory	4	717.5	2870
-50783316	Local models are good enough now	https://www.potluria.com/blog/local-models-are-good-enough-now	4	645	2580
-50783703	LLM UI smells and how to avoid them	https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb	4	1160.5	4642
-50784883	Making open-source models reliable research assistants for mathematicians	https://hy.tencent.ai/research/hymath?langVersion=en	3	980	2940
-50785014	Cracking the cryptogram in a Zürich law firm's window	https://www.dogatekin.com/blog/zurich-cryptogram/	4	638	2552
-50790743	Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>	https://chetaslua.github.io/pelican-ride/	4	725	2900
-50792816	So all software is free as in money now?	https://matduggan.com/so-all-software-is-free-as-in-money-now/	4	697	2788
-50793627	No Internet, No Problem: LoRa for an Off-Grid Alpine Hut	https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/	4	609	2436
-50797510	They are vibecoding in the field	https://fig.blue/posts/they-are-vibecoding-in-the-field/	4	695	2780
-50802204	Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures	https://twitter.com/__alpoge__/status/2130080183470411888	4	789	3156
-50807594	Security Update Regarding HashiCorp CI Systems	https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844	3	802	2406
-50809071	On Donald Knuth’s lecture “Claude and The Art of Computer Programming”	https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end	3	1111	3333
-50810882	The EU is sneaking Chat Control through the backdoor	https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance	4	1082.5	4330
-50810899	State of AI, 2026	https://openrouter.ai/state-of-ai/2026	4	634	2536
-50810966	Nano Banana 3	https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/	4	1314.5	5258
-50812001	Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations	https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380	4	593	2372
-50812260	I am curious about the anti-AI motivations	https://twitter.com/ID_AA_Carmack/status/2130364067005251907	5	527	2635
-50818064	Anneal – Formal verification for Rust programs in Lean 4	https://github.com/google/anneal	4	772.5	3090
-50826306	The internet needs new locks. Don't let NSA pick them	https://soghoian.net/blog/internet-needs-new-locks/	3	1311	3933
-50826766	Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say	https://twitter.com/i/trending/2130681329087906197	3	1153	3459
-50836021	Cloudflare's forced withdrawal of 1.1.1.1 from Belgium	https://blog.cloudflare.com/1111-withdrawal-from-belgium/	3	1206	3618
-50836606	New Danish social network Theta reaches 86k users in two days	https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/	3	998	2994
-50837118	GitHub Sponsors took a $1k fee on a $1k donation	https://hyperknot.com/blog/github-sponsors-fee-bug/	3	3101	9303
-50842081	Evangelion UI	https://www.ff.bio/ui/evangelion	3	1070	3210
-50843521	Attention really is all you need	https://nickalexander.org/attention-really-is-all-you-need.html	3	828	2484
+50602947	What Happened to Silicon Valley?	https://www.oreilly.com/radar/what-happened-to-silicon-valley/	3	852	2556
+50660180	AI made self-hosting fun again	https://janlukas.blog/posts/ai-self-hosting	3	1185	3555
+50663595	Group chat where your AI talks behind your back	https://construct22.com/	3	747	2241
+50664325	Claude sabotaging ML research tasks?	https://twitter.com/RealAstropulse/status/2126119408997466389	3	833	2499
+50676672	Farewell	https://github.com/p-e-w/heretic/issues/601	3	1183	3549
+50676723	Audible removes download option for purchased audiobooks	https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks	3	1542	4626
+50678901	Silently degrading the model's capabilities is sabotage	https://twitter.com/TimSweeneyEpic/status/2126682647862862063	3	1058	3174
+50690685	Why I can't sell you a €1 email inbox	https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/	3	1003	3009
+50698797	People report Claude sabotages any ML-related projects/tasks	https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/	3	1130	3390
+50698903	Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs	https://github.com/QuixiAI/nvdriver	3	956	2868
+50749139	Rex is now available to everyone	https://www.superlogical.com/updates/rex-available-to-everyone	3	1117	3351
+50754860	I quit big tech to build with AI	https://drawsolve.com/blog/building-with-ai	3	890	2670
+50761662	Owls in Towels	https://owlsintowels.org/	5	637	3185
+50770896	NSA, NIST, and post-quantum crypto: my second lawsuit against the US government	https://blog.cr.yp.to/20220805-nsa.html	3	974	2922
+50771319	California to require businesses to provide customers with human support	https://calmatters.digitaldemocracy.org/bills/b-29278	3	724	2172
+50779419	The bitter lesson for agent memory	https://hatchery.build/blog/the-bitter-lesson-for-agent-memory	3	718	2154
+50790743	Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>	https://chetaslua.github.io/pelican-ride/	3	725	2175
+50798138	The tiny chip that powers Montreal subway tickets	https://www.righto.com/2024/06/montreal-mifare-ultralight-nfc.html	3	930	2790
+50802204	Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures	https://twitter.com/__alpoge__/status/2130080183470411888	3	789	2367
+50809071	On Donald Knuth’s lecture “Claude and The Art of Computer Programming”	https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end	3	1114	3342
+50810966	Nano Banana 3	https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/	3	1315	3945
+50836021	Cloudflare's forced withdrawal of 1.1.1.1 from Belgium	https://blog.cloudflare.com/1111-withdrawal-from-belgium/	3	1215	3645
+50842081	Evangelion UI	https://www.ff.bio/ui/evangelion	3	1072	3216
+50843521	Attention really is all you need	https://nickalexander.org/attention-really-is-all-you-need.html	3	833	2499
 50843712	GitLab pushes a prompt injection to every instance	https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/	3	778	2334
-50847856	US govt and frontier AI labs plotting to kill off open-weight AI models?	https://twitter.com/franzbruckhoff/status/2130839147124519241	3	972	2916
-50848787	Is your son an open source AI hacker?	https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html	3	1144	3432
-50850418	OpenFace – A permanent archive for open-source AI models	https://openface.co/	3	985	2955
-50852005	Dario Amodei wants to destroy open LLMs through the TRACE Act?	https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants	5	2083	10415
-50854703	Stop the STOP CSAM Act	https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/	4	937.5	3750
-50856761	MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead	https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/	4	631.5	2526
-50861500	How Diplomats See the World	https://asteriskmag.com/issues/15/how-diplomats-see-the-world	4	685	2740
+50847856	US govt and frontier AI labs plotting to kill off open-weight AI models?	https://twitter.com/franzbruckhoff/status/2130839147124519241	3	975	2925
+50850418	OpenFace – A permanent archive for open-source AI models	https://openface.co/	3	991	2973
+50852005	Dario Amodei wants to destroy open LLMs through the TRACE Act?	https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants	3	2086	6258
+50861500	How Diplomats See the World	https://asteriskmag.com/issues/15/how-diplomats-see-the-world	3	961	2883
+50893962	How I cut GTA Online loading times by 70%	https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/	7	476	3332
+50912948	Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]	https://www.youtube.com/watch?v=1Lka-hNXP74	3	1024	3072
